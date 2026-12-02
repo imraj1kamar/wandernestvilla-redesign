@@ -4,14 +4,13 @@
     "homeHref": "/"
   },
   "navLinks": [
-    { "id": "explore-villas", "label": "Explore Villas", "href": "/villas" },
     { "id": "resorts", "label": "Resorts", "href": "/villas?type=Boutique+Resorts" },
-    { "id": "collections", "label": "Collections", "href": "/#collections" },
-    { "id": "weekend-guide", "label": "Weekend Guide", "href": "/#weekend-guide" }
+    { "id": "villas", "label": "Villas", "href": "/villas" },
+    { "id": "destinations", "label": "Destinations", "href": "/#collections" }
   ],
   "headerActions": {
     "primaryCta": {
-      "label": "Explore Stays",
+      "label": "RESERVE",
       "href": "/villas"
     },
     "account": {

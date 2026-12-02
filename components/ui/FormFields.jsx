@@ -5,12 +5,12 @@ import { ChevronDown, Mail, Hash, Upload, X, FileText } from "lucide-react";
 import Button, { IconButton } from "@/components/ui/Button";
 
 const BASE_WRAPPER =
-  "flex items-center bg-white rounded-xl border border-sand transition-colors duration-200 focus-within:border-forest shadow-2xs overflow-hidden";
+  "flex items-center bg-white rounded-lg border border-sand transition-colors duration-200 focus-within:border-charcoal overflow-hidden";
 
 const LABEL_CLASS =
   "block text-xs font-semibold uppercase tracking-wider text-olive mb-1.5";
 
-const ERROR_CLASS = "text-xs text-red-600 mt-1";
+const ERROR_CLASS = "text-xs text-forest-dark mt-1";
 
 function BaseInput({
   type,
@@ -29,8 +29,8 @@ function BaseInput({
         type={type}
         suppressHydrationWarning
         {...props}
-        className={`w-full text-charcoal placeholder:text-olive/70 bg-transparent focus:outline-none disabled:opacity-50 ${
-          inputClassName || "text-xs sm:text-sm"
+        className={`w-full text-charcoal placeholder:text-olive bg-transparent focus:outline-none disabled:opacity-50 ${
+          inputClassName || "text-sm leading-[1.4] font-normal"
         } ${!label && !error ? className : ""}`.trim()}
       />
     );
@@ -63,8 +63,8 @@ function BaseInput({
           type={type}
           suppressHydrationWarning
           {...props}
-          className={`w-full text-charcoal placeholder:text-olive/60 bg-transparent focus:outline-none disabled:opacity-50 ${
-            inputClassName || "py-3 text-sm font-medium"
+          className={`w-full text-charcoal placeholder:text-olive bg-transparent focus:outline-none disabled:opacity-50 ${
+            inputClassName || "py-2.5 text-sm leading-[1.4] font-normal"
           }`.trim()}
         />
         {suffix && (
@@ -356,7 +356,7 @@ export function SwitchInput({
   );
 }
 
-/* 9. Deep Forest Green Checkbox */
+/* 9. Brand Crimson Checkbox */
 export function CheckboxInput({
   label,
   checked = false,
@@ -427,7 +427,7 @@ export function FileUploadInput({
           onChange={handleSelect}
           className="hidden"
         />
-        <div className="w-10 h-10 rounded-full bg-sand/70 text-ochre flex items-center justify-center mx-auto mb-2">
+        <div className="w-10 h-10 rounded-full bg-sand/70 text-charcoal flex items-center justify-center mx-auto mb-2">
           <Upload className="w-5 h-5" />
         </div>
         <p className="text-sm font-medium text-charcoal">
@@ -445,7 +445,7 @@ export function FileUploadInput({
               className="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-white border border-sand text-xs text-charcoal"
             >
               <span className="flex items-center gap-2 truncate">
-                <FileText className="w-4 h-4 text-forest shrink-0" />
+                <FileText className="w-4 h-4 text-charcoal shrink-0" />
                 <span className="truncate font-medium">{file.name}</span>
               </span>
               <IconButton
@@ -482,12 +482,12 @@ export function TextareaInput({
           {label}
         </label>
       )}
-      <div className="bg-white rounded-xl border border-sand transition-colors duration-200 focus-within:border-forest shadow-2xs p-3.5">
+      <div className="bg-white rounded-lg border border-sand transition-colors duration-200 focus-within:border-charcoal p-3.5">
         <textarea
           rows={rows}
           suppressHydrationWarning
           {...props}
-          className="w-full text-sm font-medium text-charcoal placeholder:text-olive/60 bg-transparent focus:outline-none resize-none"
+          className="w-full text-sm leading-[1.4] font-normal text-charcoal placeholder:text-olive bg-transparent focus:outline-none resize-none"
         />
       </div>
       {error && <p className={ERROR_CLASS}>{error}</p>}

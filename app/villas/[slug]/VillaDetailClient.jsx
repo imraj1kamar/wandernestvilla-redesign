@@ -82,9 +82,9 @@ const villaReviews = villaReviewsData[villa.id] || [];
         location={`${villa.location}, ${locationRegion}`}
         actions={
           <Button
-            variant={headerMapOpen ? "primary" : "outline"}
+            variant={headerMapOpen ? "outline-active" : "outline"}
             onClick={() => setHeaderMapOpen((prev) => !prev)}
-            leftIcon={<MapPin className="w-4 h-4 text-ochre" />}
+            leftIcon={<MapPin className="w-4 h-4" />}
           >
             <span>
               {headerMapOpen
@@ -131,17 +131,17 @@ const villaReviews = villaReviewsData[villa.id] || [];
               <h2 className="font-serif text-2xl sm:text-3xl text-charcoal mb-3">
                 {sections.aboutHeading}
               </h2>
-              <p className="text-sm sm:text-base text-olive leading-relaxed">
+              <p className="text-sm sm:text-base text-charcoal/80 leading-relaxed">
                 {aboutText}
               </p>
 
               <div className="mt-4 flex flex-wrap gap-3 text-xs font-medium text-charcoal">
                 <span className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-sand">
-                  <Clock className="w-3.5 h-3.5 text-ochre" />
+                  <Clock className="w-3.5 h-3.5 text-charcoal" />
                   {sections.checkInTimeLabel}: {villa.checkInTime || "2:00 PM"}
                 </span>
                 <span className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-sand">
-                  <Clock className="w-3.5 h-3.5 text-ochre" />
+                  <Clock className="w-3.5 h-3.5 text-charcoal" />
                   {sections.checkOutTimeLabel}:{" "}
                   {villa.checkOutTime || "11:00 AM"}
                 </span>

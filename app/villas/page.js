@@ -10,7 +10,6 @@ import {
   LayoutGrid,
   List,
   X,
-  MapPin,
 } from "lucide-react";
 import {
   setSearchQuery,
@@ -288,7 +287,7 @@ function VillasListingContent() {
                     type="button"
                     suppressHydrationWarning
                     onClick={() => setShowMap(false)}
-                    className="btn-primary text-xs"
+                    className="btn-outline text-xs"
                   >
                     Back to Grid View
                   </button>
@@ -296,25 +295,7 @@ function VillasListingContent() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
                   {filteredVillas.map((v) => (
-                    <div
-                      key={v.id}
-                      className="bg-white p-4 rounded-2xl border border-sand flex items-center justify-between gap-3"
-                    >
-                      <div>
-                        <span className="inline-flex items-center gap-1 text-xs font-semibold text-ochre">
-                          <MapPin className="w-3.5 h-3.5" /> {v.location}
-                        </span>
-                        <h3 className="font-semibold text-sm text-charcoal mt-0.5">
-                          {v.title}
-                        </h3>
-                        <p className="text-xs text-olive mt-0.5">
-                          ₹{v.pricePerNight.toLocaleString("en-IN")} / night
-                        </p>
-                      </div>
-                      <span className="px-2.5 py-1 rounded-full bg-forest text-white text-xs font-semibold">
-                        ★ {v.rating}
-                      </span>
-                    </div>
+                    <VillaCard key={v.id} villa={v} variant="horizontal" />
                   ))}
                 </div>
               </div>

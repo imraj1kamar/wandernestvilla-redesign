@@ -3,8 +3,8 @@
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname, useSearchParams, useRouter } from "next/navigation";
-import { User, Heart, Menu, X } from "lucide-react";
-import { useSelector } from "react-redux";
+import { User, Menu, X } from "lucide-react";
+import BrandLogo from "@/components/ui/BrandLogo";
 import Button, { IconButton } from "@/components/ui/Button";
 import LoginModal from "@/components/ui/LoginModal";
 import navigationData from "@/data/navigation.json";
@@ -16,15 +16,10 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [loginModalOpen, setLoginModalOpen] = useState(false);
 
-  const savedCount = useSelector(
-    (state) => state.villas?.savedIds?.length || 0
-  );
-
   const { brand, navLinks, headerActions } = navigationData;
 
   const handleAccountClick = () => {
     setMobileOpen(false);
-    // Tablet & Desktop (>= 768px) -> Open Modal | Mobile (< 768px) -> Open /login page
     if (typeof window !== "undefined" && window.innerWidth >= 768) {
       setLoginModalOpen(true);
     } else {
@@ -47,58 +42,45 @@ export default function Navbar() {
 
   return (
     <>
-      <header className="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-sand">
-        <div className="container-page h-20 flex items-center justify-between gap-4">
-          {/* Left: Mountain + Villa Roof Logo & Brand Name */}
-          <Link href={brand.homeHref} className="flex items-center gap-2.5 group shrink-0">
-            <svg
-              width="38"
-              height="34"
-              viewBox="0 0 44 38"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              className="transition-transform duration-200 group-hover:scale-105"
-            >
-              <path
-                d="M3 30L14 11L21.5 22L27.5 13.5L39 30"
-                stroke="var(--color-forest)"
-                strokeWidth="2.4"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-              <circle cx="22" cy="7.5" r="2.8" fill="var(--color-ochre)" />
-              <path
-                d="M12.5 30L21.5 21.5L30.5 30"
-                stroke="var(--color-ochre)"
-                strokeWidth="2.2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-              <path
-                d="M2 34C10 31.5 16 35.5 23 33.5C30 31.5 35 34.5 41 33"
-                stroke="var(--color-forest)"
-                strokeWidth="2"
-                strokeLinecap="round"
-              />
-            </svg>
-
-            <span className="font-serif text-[24px] sm:text-[26px] tracking-tight text-charcoal font-normal">
-              {brand.name}
-            </span>
+      <header className="sticky top-0 z-40 bg-white border-b border-sand">
+        {/* Mobile Header (< md) */}
+        <div className="md:hidden h-16 px-4 bg-white flex items-center justify-between">
+          <Link href={brand.homeHref} className="flex items-center shrink-0">
+            <BrandLogo variant="light" />
           </Link>
 
-          {/* Center: Guest Navigation Links from JSON */}
-          <nav className="hidden lg:flex items-center gap-8">
+          <button
+            type="button"
+            onClick={() => setMobileOpen((prev) => !prev)}
+            aria-label="Toggle Menu"
+            aria-expanded={mobileOpen}
+            className="w-10 h-10 flex items-center justify-center text-charcoal rounded-md hover:bg-cream transition-colors"
+          >
+            {mobileOpen ? (
+              <X className="w-6 h-6 text-charcoal" strokeWidth={1.5} />
+            ) : (
+              <Menu className="w-6 h-6 text-charcoal" strokeWidth={1.5} />
+            )}
+          </button>
+        </div>
+
+        {/* Desktop Header (>= md) */}
+        <div className="hidden md:flex container-page h-20 items-center justify-between gap-4">
+          {/* Left: Brand Logo */}
+          <Link href={brand.homeHref} className="flex items-center group shrink-0">
+            <BrandLogo variant="light" />
+          </Link>
+
+          {/* Center: Horizontal Navigation */}
+          <nav className="hidden md:flex items-center gap-8">
             {navLinks.map((item) => {
               const active = isLinkActive(item.href);
               return (
                 <Link
                   key={item.id}
                   href={item.href}
-                  className={`text-[15px] transition-colors ${
-                    active
-                      ? "text-forest font-semibold"
-                      : "text-charcoal/85 hover:text-forest font-normal"
+                  className={`font-sans text-[15px] lg:text-base font-medium leading-none transition-colors ${
+                    active ? "text-forest" : "text-charcoal hover:text-forest"
                   }`}
                 >
                   {item.label}
@@ -107,11 +89,12 @@ export default function Navbar() {
             })}
           </nav>
 
-          {/* Right: Primary Guest CTA + Profile (Modal/Page) & Wishlist Icons */}
-          <div className="flex items-center gap-3 sm:gap-4">
+          {/* Far Right: Primary CTA (RESERVE) + Account Trigger */}
+          <div className="flex items-center gap-3">
             <Button
+              variant="primary"
               href={headerActions.primaryCta.href}
-              className="hidden sm:inline-flex"
+              className="btn-primary rounded-md px-5 py-2.5 font-sans text-xs sm:text-sm font-bold uppercase tracking-[0.08em]"
             >
               {headerActions.primaryCta.label}
             </Button>
@@ -120,42 +103,49 @@ export default function Navbar() {
               onClick={handleAccountClick}
               aria-label={headerActions.account.label}
             >
-              <User className="w-5 h-5 stroke-[1.6]" />
-            </IconButton>
-
-            {/* Mobile Menu Toggle */}
-            <IconButton
-              onClick={() => setMobileOpen((prev) => !prev)}
-              aria-label="Toggle Menu"
-              shape="square"
-              className="lg:hidden"
-            >
-              {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              <User className="w-5 h-5 text-charcoal" strokeWidth={1.5} />
             </IconButton>
           </div>
         </div>
 
-        {/* Mobile Drawer */}
+        {/* Mobile Navigation Drawer */}
         {mobileOpen && (
-          <div className="lg:hidden bg-cream border-t border-sand px-4 py-4 space-y-3 shadow-md">
-            {navLinks.map((item) => (
-              <Link
-                key={item.id}
-                href={item.href}
-                onClick={() => setMobileOpen(false)}
-                className="block py-2 text-sm font-medium text-charcoal hover:text-forest border-b border-sand/60"
-              >
-                {item.label}
-              </Link>
-            ))}
-            <Button
-              href={headerActions.primaryCta.href}
-              onClick={() => setMobileOpen(false)}
-              fullWidth
-              className="mt-2"
+          <div className="md:hidden bg-white border-t border-sand px-4 py-4 space-y-2 shadow-md">
+            {navLinks.map((item) => {
+              const active = isLinkActive(item.href);
+              return (
+                <Link
+                  key={item.id}
+                  href={item.href}
+                  onClick={() => setMobileOpen(false)}
+                  className={`block py-2.5 text-base font-medium border-b border-sand/60 transition-colors ${
+                    active ? "text-forest" : "text-charcoal hover:text-forest"
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
+
+            <button
+              type="button"
+              onClick={handleAccountClick}
+              className="w-full flex items-center gap-2.5 py-2.5 text-base font-medium text-charcoal hover:text-forest border-b border-sand/60 text-left transition-colors"
             >
-              {headerActions.primaryCta.label}
-            </Button>
+              <User className="w-5 h-5 text-charcoal" strokeWidth={1.5} />
+              <span>{headerActions.account.label}</span>
+            </button>
+
+            <div className="pt-2">
+              <Button
+                variant="primary"
+                href={headerActions.primaryCta.href}
+                onClick={() => setMobileOpen(false)}
+                className="btn-primary w-full rounded-md px-5 py-3 font-sans text-sm font-bold uppercase tracking-[0.08em]"
+              >
+                {headerActions.primaryCta.label}
+              </Button>
+            </div>
           </div>
         )}
       </header>

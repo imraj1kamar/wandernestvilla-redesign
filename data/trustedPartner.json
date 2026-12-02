@@ -3,20 +3,20 @@
   "items": [
     {
       "id": "curated-stays",
-      "icon": "concierge-cloche",
-      "title": "Curated Stays",
+      "icon": "private-villa",
+      "title": "Curated Private Villas",
       "description": "Only the best getaways, handpicked for you"
     },
     {
       "id": "unmatched-service",
-      "icon": "verified-ribbon",
-      "title": "Unmatched Service",
+      "icon": "concierge",
+      "title": "24/7 Concierge Service",
       "description": "Dedicated concierge & travel assistance"
     },
     {
       "id": "impeccable-collection",
-      "icon": "villa-home",
-      "title": "Impeccable Collection",
+      "icon": "instant-reserve",
+      "title": "Instant Reserve Quality",
       "description": "Clean, safe, and quality-checked collection of stays"
     }
   ]

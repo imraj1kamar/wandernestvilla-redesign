@@ -64,7 +64,7 @@ export default function VillaReviewsSection({
         <Button
           variant="outline"
           onClick={() => setModalOpen(true)}
-          leftIcon={<PenLine className="w-4 h-4 text-ochre" />}
+          leftIcon={<PenLine className="w-4 h-4" />}
         >
           <span>Write a Review</span>
         </Button>
@@ -117,7 +117,7 @@ export default function VillaReviewsSection({
                     {rev.author}
                   </p>
                   <p className="text-[11px] text-olive flex items-center gap-1 mt-0.5 min-w-0">
-                    <MapPin className="w-3 h-3 text-ochre shrink-0" />
+                    <MapPin className="w-3 h-3 text-olive shrink-0" />
                     <span className="truncate">
                       {rev.location}
                       {rev.date ? ` • ${rev.date}` : ""}

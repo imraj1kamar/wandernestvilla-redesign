@@ -15,7 +15,7 @@ export default function CollectionCard({
   return (
     <Link
       href={href}
-      className={`group relative block rounded-2xl overflow-hidden shadow-xs ${
+      className={`group relative block rounded-2xl overflow-hidden bg-sand shadow-xs ${
         isGuide ? "h-64 sm:h-72" : "h-72 sm:h-80"
       }`}
     >
@@ -26,7 +26,7 @@ export default function CollectionCard({
         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
         className="object-cover transition-transform duration-500 group-hover:scale-105"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/30 to-transparent" />
 
       <div
         className={`absolute bottom-5 inset-x-4 text-white ${

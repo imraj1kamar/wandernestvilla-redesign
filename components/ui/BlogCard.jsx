@@ -9,7 +9,7 @@ export default function BlogCard({ blog }) {
       <div className="p-3.5 pb-0">
         <Link
           href={`/blogs/${blog.slug}`}
-          className="relative block h-52 sm:h-56 rounded-2xl overflow-hidden group"
+          className="relative block h-52 sm:h-56 rounded-2xl overflow-hidden bg-sand group"
         >
           <Image
             src={blog.image}
@@ -37,7 +37,7 @@ export default function BlogCard({ blog }) {
               <>
                 <span>•</span>
                 <span className="inline-flex items-center gap-1">
-                  <Clock className="w-3 h-3 text-ochre" />
+                  <Clock className="w-3 h-3 text-olive" />
                   {blog.readTime}
                 </span>
               </>
@@ -65,7 +65,7 @@ export default function BlogCard({ blog }) {
 
           <Link
             href={`/blogs/${blog.slug}`}
-            className="inline-flex items-center gap-1 text-xs sm:text-sm font-semibold text-forest hover:text-ochre transition-colors"
+            className="inline-flex items-center gap-1 text-xs sm:text-sm font-semibold text-forest hover:text-ochre-dark transition-colors"
           >
             <span>Read Story</span>
             <ArrowUpRight className="w-4 h-4" />

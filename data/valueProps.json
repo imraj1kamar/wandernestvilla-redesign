@@ -3,25 +3,25 @@
   "items": [
     {
       "id": "handpicked",
-      "icon": "badge-check",
+      "icon": "private-villa",
       "title": "Handpicked & Verified",
       "description": "Villas personally visited for quality"
     },
     {
       "id": "short-drive",
-      "icon": "car",
+      "icon": "ocean-view",
       "title": "A Short Drive Away",
       "description": "Quick weekend retreats from Mumbai & Pune"
     },
     {
       "id": "vetted-luxury",
-      "icon": "gem",
+      "icon": "infinity-pool",
       "title": "Vetted Luxury",
       "description": "Private pools, scenic views & home cooks"
     },
     {
       "id": "guest-care",
-      "icon": "headphones",
+      "icon": "concierge",
       "title": "24/7 Guest Care",
       "description": "Smooth check-in & dedicated on-ground teams"
     }

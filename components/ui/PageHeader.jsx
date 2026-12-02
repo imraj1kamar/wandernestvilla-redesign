@@ -52,7 +52,7 @@ export default function PageHeader({
 
             {location && (
               <span className="inline-flex items-center gap-1">
-                <MapPin className="w-4 h-4 text-ochre" />
+                <MapPin className="w-4 h-4 text-charcoal" />
                 {location}
               </span>
             )}

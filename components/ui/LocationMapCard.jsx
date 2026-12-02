@@ -31,14 +31,14 @@ export default function LocationMapCard({
       {/* Top Info & Directions Bar */}
       <div className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-sand bg-white">
         <div className="flex items-start gap-2.5">
-          <MapPin className="w-4 h-4 text-ochre shrink-0 mt-1" />
+          <MapPin className="w-4 h-4 text-charcoal shrink-0 mt-1" />
           <div>
             <h3 className="font-semibold text-sm sm:text-base text-charcoal">
               {title} — {addressText}
             </h3>
             <p className="text-xs text-olive flex flex-wrap items-center gap-2 mt-0.5">
               <span className="inline-flex items-center gap-1">
-                <Car className="w-3.5 h-3.5 text-ochre" />
+                <Car className="w-3.5 h-3.5 text-charcoal" />
                 {driveMumbaiHrs} hrs from Mumbai • {drivePuneHrs} hrs from Pune
               </span>
             </p>
@@ -51,7 +51,7 @@ export default function LocationMapCard({
           rel="noopener noreferrer"
           className="btn-outline py-2 px-4 text-xs self-start sm:self-auto"
         >
-          <Navigation className="w-3.5 h-3.5 text-ochre" />
+          <Navigation className="w-3.5 h-3.5" />
           <span>Open in Google Maps</span>
         </a>
       </div>
@@ -71,7 +71,7 @@ export default function LocationMapCard({
       {!compact && landmarks.length > 0 && (
         <div className="px-5 py-3.5 bg-sand/40 border-t border-sand flex flex-wrap items-center gap-2.5">
           <span className="inline-flex items-center gap-1 text-xs font-semibold text-charcoal mr-1">
-            <Compass className="w-3.5 h-3.5 text-ochre" />
+            <Compass className="w-3.5 h-3.5 text-charcoal" />
             Nearby:
           </span>
           {landmarks.map((place) => (

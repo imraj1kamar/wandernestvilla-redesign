@@ -5,22 +5,16 @@ function SparkleAccent() {
   return (
     <svg
       aria-hidden="true"
-      width="28"
-      height="28"
-      viewBox="0 0 28 28"
+      viewBox="0 0 24 24"
       fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className="-mt-3 ml-1.5 text-ochre shrink-0"
+      stroke="currentColor"
+      strokeWidth="1.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className="icon-minimal -mt-3 ml-1.5 text-ochre"
     >
-      <path
-        d="M10 2C10.5 6.5 11.5 7.5 16 8C11.5 8.5 10.5 9.5 10 14C9.5 9.5 8.5 8.5 4 8C8.5 7.5 9.5 6.5 10 2Z"
-        fill="currentColor"
-        fillOpacity="0.75"
-      />
-      <path
-        d="M21 12C21.3 14.8 22.2 15.7 25 16C22.2 16.3 21.3 17.2 21 20C20.7 17.2 19.8 16.3 17 16C19.8 15.7 20.7 14.8 21 12Z"
-        fill="currentColor"
-      />
+      <path d="M12 3L13.8 8.2L19 10L13.8 11.8L12 17L10.2 11.8L5 10L10.2 8.2L12 3Z" />
+      <path d="M19.5 15.5L20.3 17.7L22.5 18.5L20.3 19.3L19.5 21.5L18.7 19.3L16.5 18.5L18.7 17.7L19.5 15.5Z" />
     </svg>
   );
 }
@@ -58,7 +52,7 @@ export default function SectionHeader({
     return (
       <div className={`mb-10 ${className}`.trim()}>
         {eyebrow && (
-          <span className="block text-[11px] font-semibold uppercase tracking-[0.22em] text-ochre mb-2 text-center">
+          <span className="block eyebrow-label text-ochre-dark mb-2 text-center">
             {eyebrow}
           </span>
         )}
@@ -104,7 +98,7 @@ export default function SectionHeader({
     >
       <div>
         {eyebrow && (
-          <span className="block text-[11px] font-semibold uppercase tracking-[0.22em] text-ochre mb-2">
+          <span className="block eyebrow-label text-ochre-dark mb-2">
             {eyebrow}
           </span>
         )}

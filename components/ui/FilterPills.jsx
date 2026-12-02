@@ -1,7 +1,7 @@
 "use client";
 
-import { Waves, Mountain, PawPrint, Users } from "lucide-react";
 import Button from "@/components/ui/Button";
+import BrandIcon from "@/components/ui/BrandIcon";
 
 const DEFAULT_HERO_PILLS = [
   {
@@ -9,28 +9,28 @@ const DEFAULT_HERO_PILLS = [
     label: "Villas with Private Pools",
     value: "Private Pool",
     href: "/villas?amenity=Private+Pool",
-    icon: Waves,
+    icon: "infinity-pool",
   },
   {
     id: "hill-mist",
     label: "Hill & Mist Views",
     value: "Mist-Facing",
     href: "/villas?amenity=Mist-Facing",
-    icon: Mountain,
+    icon: "ocean-view",
   },
   {
     id: "pet-friendly",
     label: "Pet Friendly",
     value: "Pet Friendly",
     href: "/villas?amenity=Pet+Friendly",
-    icon: PawPrint,
+    icon: "pet-friendly",
   },
   {
     id: "group-getaways",
     label: "Group Getaways",
     value: "4-5 BHK",
     href: "/villas?bhk=4-5+BHK",
-    icon: Users,
+    icon: "private-villa",
   },
 ];
 
@@ -46,7 +46,6 @@ export default function FilterPills({
   return (
     <div className={`flex flex-wrap items-center gap-2.5 sm:gap-3 ${alignmentClass}`}>
       {items.map((pill) => {
-        const Icon = pill.icon;
         const isActive = activeValues.includes(pill.value);
 
         return (
@@ -55,7 +54,16 @@ export default function FilterPills({
             variant={isActive ? "pill-active" : "pill"}
             href={onToggle ? undefined : pill.href}
             onClick={onToggle ? () => onToggle(pill.value) : undefined}
-            leftIcon={Icon ? <Icon className="w-4 h-4 text-ochre" /> : null}
+            leftIcon={
+              pill.icon ? (
+                <BrandIcon
+                  name={pill.icon}
+                  className={`w-4 h-4 ${
+                    isActive ? "text-white" : "text-charcoal"
+                  }`}
+                />
+              ) : null
+            }
             className="gap-1.5"
           >
             <span>{pill.label}</span>

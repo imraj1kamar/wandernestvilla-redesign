@@ -35,7 +35,7 @@ export default function ChecklistGrid({
               key={key}
               className="flex items-center gap-2.5 p-3.5 rounded-xl bg-white border border-sand text-sm text-charcoal"
             >
-              <Icon className="w-4 h-4 text-forest shrink-0" />
+              <Icon className="w-4 h-4 text-charcoal shrink-0" />
               <span>{label}</span>
             </div>
           );

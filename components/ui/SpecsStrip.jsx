@@ -31,7 +31,7 @@ export default function SpecsStrip({
             key={item.id || `${item.label}-${idx}`}
             className="flex items-center gap-3"
           >
-            <Icon className="w-5 h-5 text-ochre shrink-0" />
+            <Icon className="w-5 h-5 text-charcoal shrink-0" />
             <div>
               <p className="text-xs text-olive">{item.label}</p>
               <p className="text-sm font-semibold text-charcoal">{item.value}</p>

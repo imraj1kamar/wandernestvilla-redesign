@@ -103,7 +103,7 @@ export default function BookingCard({
 
       {booked ? (
         <div className="py-8 text-center space-y-3">
-          <CheckCircle2 className="w-12 h-12 text-forest mx-auto" />
+          <CheckCircle2 className="w-12 h-12 text-whatsapp mx-auto" />
           <h3 className="font-serif text-2xl text-charcoal">
             {labels.successTitle}
           </h3>
@@ -185,7 +185,7 @@ export default function BookingCard({
 
           {labels.trustNote && (
             <p className="flex items-center justify-center gap-1.5 text-xs text-olive pt-1">
-              <ShieldCheck className="w-4 h-4 text-forest shrink-0" />
+              <ShieldCheck className="w-4 h-4 text-charcoal shrink-0" />
               <span>{labels.trustNote}</span>
             </p>
           )}

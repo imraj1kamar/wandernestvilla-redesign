@@ -32,7 +32,7 @@ export default function FeatureChips({
               key={key}
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-sand/70 text-charcoal text-xs sm:text-sm font-medium"
             >
-              {Icon && <Icon className="w-3.5 h-3.5 text-ochre shrink-0" />}
+              {Icon && <Icon className="w-3.5 h-3.5 text-charcoal shrink-0" />}
               <span>{label}</span>
             </span>
           );

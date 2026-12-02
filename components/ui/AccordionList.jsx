@@ -31,13 +31,13 @@ export default function AccordionList({ title, items = [] }) {
                 </span>
                 <ChevronDown
                   className={`w-4 h-4 text-olive shrink-0 transition-transform duration-200 ${
-                    isOpen ? "rotate-180 text-forest" : ""
+                    isOpen ? "rotate-180 text-charcoal" : ""
                   }`}
                 />
               </button>
 
               {isOpen && (
-                <div className="px-5 pb-4 text-xs sm:text-sm text-olive leading-relaxed border-t border-sand/60 pt-3">
+                <div className="px-5 pb-4 text-xs sm:text-sm text-charcoal/80 leading-relaxed border-t border-sand/60 pt-3">
                   {item.answer}
                 </div>
               )}

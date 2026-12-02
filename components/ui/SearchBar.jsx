@@ -88,7 +88,7 @@ export default function SearchBar({
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-white rounded-2xl md:rounded-full shadow-lg border border-sand p-2 sm:p-2.5 grid grid-cols-1 md:grid-cols-12 gap-2 items-center relative"
+      className="bg-white rounded-xl shadow-md border border-sand p-2 sm:p-2.5 grid grid-cols-1 md:grid-cols-12 gap-2 items-stretch relative"
     >
       {/* 1. Location / Villa / Resort */}
       <SelectInput
@@ -98,14 +98,12 @@ export default function SearchBar({
         value={location}
         onChange={(e) => setLocation(e.target.value)}
         options={LOCATIONS}
-        className="md:col-span-4 px-4 py-2 md:border-r border-sand"
+        className="md:col-span-4 input-box"
+        selectClassName={location ? "text-charcoal" : "text-olive"}
       />
 
       {/* 2. Check-in (From) & Check-out (To) Popover */}
-      <div
-        ref={dateRef}
-        className="md:col-span-3 relative px-4 py-2 md:border-r border-sand"
-      >
+      <div ref={dateRef} className="md:col-span-3 relative">
         <button
           type="button"
           suppressHydrationWarning
@@ -113,13 +111,13 @@ export default function SearchBar({
             setDateOpen((prev) => !prev);
             setGuestOpen(false);
           }}
-          className="w-full flex items-center justify-between gap-2 text-left cursor-pointer"
+          className="input-box w-full h-full flex items-center justify-between gap-2 text-left cursor-pointer"
         >
           <span className="flex items-center gap-2.5 truncate">
             <Calendar className="w-4 h-4 text-olive shrink-0" />
             <span
-              className={`text-sm font-medium truncate ${
-                checkIn ? "text-charcoal" : "text-olive/75"
+              className={`text-sm leading-[1.4] font-normal truncate ${
+                checkIn ? "text-charcoal" : "text-olive"
               }`}
             >
               {dateSummary}
@@ -143,7 +141,7 @@ export default function SearchBar({
       </div>
 
       {/* 3. Guests & Pets Dropdown */}
-      <div ref={guestRef} className="md:col-span-3 relative px-4 py-2">
+      <div ref={guestRef} className="md:col-span-3 relative">
         <button
           type="button"
           suppressHydrationWarning
@@ -151,11 +149,11 @@ export default function SearchBar({
             setGuestOpen((prev) => !prev);
             setDateOpen(false);
           }}
-          className="w-full flex items-center justify-between gap-2 text-left cursor-pointer"
+          className="input-box w-full h-full flex items-center justify-between gap-2 text-left cursor-pointer"
         >
           <span className="flex items-center gap-2.5 truncate">
             <Users className="w-4 h-4 text-olive shrink-0" />
-            <span className="text-sm font-medium text-charcoal truncate">
+            <span className="text-sm leading-[1.4] font-normal text-charcoal truncate">
               {guestSummary}
             </span>
           </span>
@@ -204,15 +202,15 @@ export default function SearchBar({
       </div>
 
       {/* 4. Explore Getaways CTA */}
-      <div className="md:col-span-2">
+      <div className="md:col-span-2 flex">
         <Button
           type="submit"
-          variant="accent"
+          variant="primary"
           size="lg"
           fullWidth
-          className="md:rounded-full whitespace-nowrap"
+          className="whitespace-nowrap"
         >
-          Explore Getaways
+          Explore
         </Button>
       </div>
     </form>

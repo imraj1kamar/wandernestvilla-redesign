@@ -96,10 +96,10 @@ export default function WriteReviewModal({
             : "opacity-0 translate-y-5 scale-95"
         }`}
       >
-        {/* Forest Green Modal Header */}
-        <div className="bg-forest text-cream px-6 py-5 flex items-start justify-between gap-4">
+        {/* Obsidian Charcoal Modal Header */}
+        <div className="bg-charcoal text-cream px-6 py-5 flex items-start justify-between gap-4">
           <div>
-            <span className="text-xs font-medium text-ochre">{subheading}</span>
+            <span className="text-xs font-medium text-ochre-light">{subheading}</span>
             <h3 className="font-serif text-2xl font-normal mt-0.5">
               {heading}
             </h3>
@@ -119,7 +119,7 @@ export default function WriteReviewModal({
         <div className="p-6">
           {submitted ? (
             <div className="py-10 text-center space-y-2.5">
-              <CheckCircle2 className="w-12 h-12 text-forest mx-auto" />
+              <CheckCircle2 className="w-12 h-12 text-whatsapp mx-auto" />
               <h4 className="font-serif text-2xl text-charcoal">
                 Thank You for Your Review!
               </h4>

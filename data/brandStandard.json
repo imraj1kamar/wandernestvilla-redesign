@@ -25,13 +25,13 @@
     }
   ],
   "features": [
-    { "id": "private-pool", "icon": "pool", "label": "Private Pool" },
-    { "id": "in-house-chef", "icon": "chef", "label": "In-house Chef" },
-    { "id": "butler-service", "icon": "butler", "label": "Butler Service" },
-    { "id": "caretaker-onsite", "icon": "caretaker", "label": "Caretaker Onsite" },
-    { "id": "local-experiences", "icon": "experiences", "label": "Local Experiences" },
-    { "id": "games-recreation", "icon": "games", "label": "Games & Recreation" },
-    { "id": "green-spaces", "icon": "garden", "label": "Green Open Spaces" },
-    { "id": "celebrations", "icon": "celebration", "label": "Personalised Celebrations" }
+    { "id": "private-pool", "icon": "infinity-pool", "label": "Infinity Pool" },
+    { "id": "in-house-chef", "icon": "fine-dining", "label": "Fine Dining" },
+    { "id": "butler-service", "icon": "concierge", "label": "24/7 Concierge" },
+    { "id": "caretaker-onsite", "icon": "keyless-entry", "label": "Keyless Entry" },
+    { "id": "local-experiences", "icon": "ocean-view", "label": "Ocean View" },
+    { "id": "games-recreation", "icon": "instant-reserve", "label": "Instant Reserve" },
+    { "id": "green-spaces", "icon": "private-villa", "label": "Private Villa" },
+    { "id": "celebrations", "icon": "spa-wellness", "label": "Spa & Wellness" }
   ]
 }

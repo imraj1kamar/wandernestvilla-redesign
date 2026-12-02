@@ -1,20 +1,20 @@
 import { Suspense } from "react";
-import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
+import { Caladea, Inter } from "next/font/google";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import FloatingContactDock from "@/components/layout/FloatingContactDock";
 import Providers from "@/store/providers";
 import "./globals.css";
 
-const playfair = Playfair_Display({
+const caladea = Caladea({
   subsets: ["latin"],
-  variable: "--font-playfair",
-  weight: ["500", "600", "700"],
+  variable: "--font-caladea",
+  weight: ["400", "700"],
 });
 
-const jakarta = Plus_Jakarta_Sans({
+const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-jakarta",
+  variable: "--font-inter",
   weight: ["400", "500", "600", "700"],
 });
 
@@ -25,13 +25,17 @@ export const metadata = {
   },
   description:
     "Handpicked luxury villas & resorts, just a short drive from Mumbai and Pune.",
+  icons: {
+    icon: "/icon.svg",
+    apple: "/icon.svg",
+  },
 };
 
 export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${playfair.variable} ${jakarta.variable} h-full antialiased`}
+      className={`${caladea.variable} ${inter.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-cream font-sans text-charcoal">
         <Providers>

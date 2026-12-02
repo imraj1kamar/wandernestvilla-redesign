@@ -1,24 +1,24 @@
 @import "tailwindcss";
 
 @theme {
-  /* Brand Color Palette */
-  --color-cream: #F9F7F2;
-  --color-sand: #EFECE4;
-  --color-forest: #1F3626;
-  --color-forest-dark: #15251a;
-  --color-ochre: #B6842D;
-  --color-ochre-light: #E5B96B;
-  --color-ochre-dark: #9c6f22;
-  --color-charcoal: #1E2420;
-  --color-olive: #5C645E;
-  --color-moss: #5C6B3C;
-  --color-mist: #E6E2D6;
-  --color-pine-glass: #18221B;
-  --color-whatsapp: #1F7A4C;
+  /* Official Brand Colour Palette (Single Source of Truth) */
+  --color-cream: #F7F4EE;          /* Warm Ivory - Editorial backgrounds */
+  --color-sand: #E6DDD0;           /* Sand Beige - Secondary cards, borders */
+  --color-forest: #B80202;         /* Wander Crimson - CTAs, primary accents */
+  --color-forest-dark: #BE0A05;    /* Vermilion Accent - Hover states, badges */
+  --color-ochre: #C9A96E;          /* Champagne Gold - Rules, luxury accents */
+  --color-ochre-light: #DEC491;    /* Soft Champagne highlight */
+  --color-ochre-dark: #A8874C;     /* Deep Champagne hover */
+  --color-charcoal: #212120;       /* Obsidian Charcoal - Primary text, dark covers */
+  --color-olive: #8A8680;          /* Soft Stone Grey - Captions, muted UI labels */
+  --color-moss: #8A8680;           /* Soft Stone Grey - Secondary neutral */
+  --color-mist: #E6DDD0;           /* Sand Beige - Subtle dividers */
+  --color-pine-glass: #212120;     /* Obsidian Charcoal - Dark glass overlays */
+  --color-whatsapp: #1F7A4C;       /* WhatsApp utility green */
 
-  /* Typography (Google Fonts se connect hoga) */
-  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
-  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  /* Official Typography System (Caladea + Inter) */
+  --font-serif: var(--font-caladea), "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
 }
 
 @layer base {
@@ -32,12 +32,32 @@
     background-color: var(--color-cream);
     color: var(--color-charcoal);
     font-family: var(--font-sans);
+    font-weight: 400;
+    line-height: 1.6;
     -webkit-font-smoothing: antialiased;
   }
 
+  /* Page Heading (H1 / H2) -> Caladea Bold (700) */
   h1, h2, .font-editorial {
     font-family: var(--font-serif);
-    letter-spacing: -0.015em;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0em;
+  }
+
+  /* Subheading (H3) -> Inter SemiBold (600) */
+  h3 {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: 0em;
+  }
+
+  /* Official Minimalist Iconography System (24x24 grid, 1.5px uniform stroke, rounded caps) */
+  svg.lucide {
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
   }
 }
 
@@ -52,34 +72,66 @@
   }
 
   /* 2. Typography & Headings */
+  .display-hero {
+    @apply font-serif text-[44px] sm:text-[52px] lg:text-[56px] font-bold leading-[1.12] tracking-[-0.01em];
+  }
+
   .section-title {
-    @apply font-serif text-3xl sm:text-4xl font-semibold text-charcoal;
+    @apply font-serif text-[28px] sm:text-[36px] font-bold leading-[1.2] tracking-normal text-charcoal;
   }
 
   .section-subtitle {
-    @apply text-sm sm:text-base text-olive mt-1.5;
+    @apply font-sans text-sm sm:text-base font-normal leading-[1.6] text-olive mt-1.5;
   }
 
-  /* 3. Reusable Buttons */
+  .eyebrow-label {
+    @apply font-sans text-[11px] sm:text-[12px] font-bold uppercase leading-[1.2] tracking-[0.16em] text-ochre;
+  }
+
+  .caption-legal {
+    @apply font-sans text-[12px] sm:text-[13px] font-normal leading-[1.45] tracking-[0.01em] text-olive;
+  }
+
+  /* 3. Minimalist Icon Utility Classes (Token-Driven) */
+  .icon-minimal {
+    @apply w-6 h-6 shrink-0;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .icon-surface-light {
+    @apply text-charcoal;
+  }
+
+  .icon-surface-dark {
+    @apply text-white;
+  }
+
+  .icon-surface-accent {
+    @apply text-ochre;
+  }
+
+  /* 4. Reusable Buttons */
   .btn-primary {
     @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg 
-           bg-forest text-white text-sm font-medium transition-colors duration-200 
-           hover:bg-forest-dark active:scale-[0.99] cursor-pointer disabled:opacity-50;
+           bg-forest text-white font-sans text-[13px] sm:text-[14px] font-bold uppercase leading-[1.2] tracking-[0.06em]
+           transition-colors duration-200 hover:bg-forest-dark active:scale-[0.99] cursor-pointer disabled:opacity-50;
   }
 
   .btn-accent {
-    @apply inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl 
-           bg-ochre text-white text-sm font-semibold transition-colors duration-200 
-           hover:bg-ochre-dark active:scale-[0.99] cursor-pointer;
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg 
+           bg-ochre text-charcoal font-sans text-[13px] sm:text-[14px] font-bold uppercase leading-[1.2] tracking-[0.06em]
+           transition-colors duration-200 hover:bg-ochre-dark hover:text-white active:scale-[0.99] cursor-pointer;
   }
 
   .btn-outline {
     @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg 
-           bg-white border border-sand text-charcoal text-sm font-medium 
-           transition-colors duration-200 hover:border-forest cursor-pointer;
+           bg-white border-[1.5px] border-charcoal text-charcoal font-sans text-[13px] sm:text-[14px] font-bold uppercase leading-[1.2] tracking-[0.06em]
+           transition-colors duration-200 hover:bg-charcoal hover:text-white active:scale-[0.99] cursor-pointer;
   }
 
-  /* 4. Filter & Category Pills (Hero + Listing Page) */
+  /* 5. Filter & Category Pills */
   .pill-filter {
     @apply inline-flex items-center gap-1.5 px-4 py-2 rounded-full 
            bg-white border border-sand text-xs sm:text-sm font-medium text-charcoal 
@@ -92,7 +144,7 @@
            transition-all duration-200 cursor-pointer select-none;
   }
 
-  /* 5. Cards & Surfaces (Villa Cards, Review Cards, Search Bar) */
+  /* 6. Cards & Surfaces */
   .card-surface {
     @apply bg-white rounded-2xl border border-sand shadow-xs overflow-hidden 
            transition-shadow duration-200 hover:shadow-md;
@@ -102,20 +154,29 @@
     @apply bg-sand rounded-3xl overflow-hidden;
   }
 
-  /* 6. Image Overlay Badge (Top Rated, Monsoon Special) */
-  .badge-overlay {
-    @apply inline-flex items-center gap-1 px-3 py-1 rounded-full 
-           bg-forest/90 backdrop-blur-xs text-white text-xs font-medium;
+  .card-dark-glass {
+    @apply bg-pine-glass/85 backdrop-blur-md border border-white/15 text-white shadow-2xl;
   }
 
-  /* 7. Form Controls (Listing Sidebar Filters) */
+  /* 7. Image Overlay Badge */
+  .badge-overlay {
+    @apply inline-flex items-center gap-1 px-3 py-1 rounded-full 
+           bg-forest-dark/95 backdrop-blur-xs text-white text-xs font-semibold tracking-[0.04em];
+  }
+
+  /* 8. Form Controls */
+  .input-box {
+    @apply rounded-lg bg-white border border-sand px-3.5 py-2.5 font-sans text-sm leading-[1.4] text-charcoal
+           placeholder:text-olive focus-within:border-charcoal transition-colors;
+  }
+
   .checkbox-forest {
     @apply w-4 h-4 rounded border-olive/40 accent-forest cursor-pointer;
   }
 
   .input-clean {
-    @apply w-full text-sm font-medium text-charcoal bg-transparent 
-           placeholder:text-olive/70 focus:outline-none;
+    @apply w-full font-sans text-sm leading-[1.4] font-normal text-charcoal bg-transparent 
+           placeholder:text-olive focus:outline-none;
   }
 }
 
@@ -125,7 +186,7 @@ input[type="range"].range-forest {
   cursor: pointer;
 }
 
-/* Slim Theme Scrollbars (Page & Sidebar Containers) */
+/* Slim Theme Scrollbars */
 html::-webkit-scrollbar {
   width: 6px;
   height: 6px;
@@ -157,7 +218,6 @@ html::-webkit-scrollbar-thumb:hover,
   background-color: var(--color-forest);
 }
 
-/* Firefox fallback without overriding ::-webkit-scrollbar width in Chromium */
 @supports (-moz-appearance: none) {
   html {
     scrollbar-width: thin;

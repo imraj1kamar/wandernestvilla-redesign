@@ -64,7 +64,7 @@ export default function FilterSidebar() {
 
       {/* 2. Property Type */}
       <div className="pb-3 border-b border-sand">
-        <h3 className="font-sans text-sm font-semibold text-ochre mb-2">
+        <h3 className="font-sans text-sm font-semibold text-ochre-dark mb-2">
           Property Type
         </h3>
         <div className="space-y-1.5">
@@ -85,7 +85,7 @@ export default function FilterSidebar() {
 
       {/* 3. Bedrooms (BHK) */}
       <div className="pb-3 border-b border-sand">
-        <h3 className="font-sans text-sm font-semibold text-ochre mb-2">
+        <h3 className="font-sans text-sm font-semibold text-ochre-dark mb-2">
           Bedrooms (BHK)
         </h3>
         <div className="space-y-1.5">
@@ -104,7 +104,7 @@ export default function FilterSidebar() {
 
       {/* 4. Popular Amenities */}
       <div className="pb-3 border-b border-sand">
-        <h3 className="font-sans text-sm font-semibold text-ochre mb-2">
+        <h3 className="font-sans text-sm font-semibold text-ochre-dark mb-2">
           Popular Amenities
         </h3>
         <div className="space-y-1.5">
@@ -123,7 +123,7 @@ export default function FilterSidebar() {
 
       {/* 5. Near By & Travel Distance */}
       <div>
-        <h3 className="font-sans text-sm font-semibold text-ochre mb-2">
+        <h3 className="font-sans text-sm font-semibold text-ochre-dark mb-2">
           Near By & Travel distance
         </h3>
         <div className="space-y-1.5">

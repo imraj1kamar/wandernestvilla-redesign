@@ -95,7 +95,7 @@ export default function HeroSection() {
         {/* Dynamic Slide Title, Subtitle & Slide Indicators */}
         <div className="relative z-10 h-full container-page flex flex-col justify-center pb-12 sm:pb-16">
           <div key={activeSlide.id} className="animate-hero-text max-w-2xl">
-            <h1 className="font-serif text-4xl sm:text-5xl lg:text-[56px] text-white font-normal leading-[1.12] tracking-tight">
+            <h1 className="display-hero text-white">
               {activeSlide.title}
             </h1>
             <p className="mt-4 text-white/90 text-base sm:text-lg max-w-lg leading-relaxed">

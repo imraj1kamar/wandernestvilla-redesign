@@ -4,6 +4,9 @@ import WhyBookSection from "./_sections/WhyBookSection";
 import TopCollectionsSection from "./_sections/TopCollectionsSection";
 import BestSellersSection from "./_sections/BestSellersSection";
 import BrandStandardSection from "./_sections/BrandStandardSection";
+import BrowseByVibe from "./_sections/BrowseByVibe";
+import ConciergeServices from "./_sections/ConciergeServices";
+import BrandStory from "./_sections/BrandStory";
 import TrustedPartnerSection from "./_sections/TrustedPartnerSection";
 import GuestStoriesSection from "./_sections/GuestStoriesSection";
 import FeaturedInSection from "./_sections/FeaturedInSection";
@@ -25,6 +28,15 @@ export default function HomePage() {
       </ScrollReveal>
       <ScrollReveal className="w-full">
         <BrandStandardSection />
+      </ScrollReveal>
+      <ScrollReveal>
+        <BrowseByVibe />
+      </ScrollReveal>
+      <ScrollReveal>
+        <ConciergeServices />
+      </ScrollReveal>
+      <ScrollReveal>
+        <BrandStory />
       </ScrollReveal>
       <ScrollReveal>
         <TrustedPartnerSection />

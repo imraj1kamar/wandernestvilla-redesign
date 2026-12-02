@@ -40,8 +40,8 @@ export function AuthContent({ onSuccess, isPage = false }) {
           : "rounded-3xl"
       }`}
     >
-      {/* Top Deep Forest Green Boutique Header */}
-      <div className="relative bg-forest text-cream px-6 sm:px-8 pt-8 pb-7 overflow-hidden">
+      {/* Top Obsidian Charcoal Boutique Header */}
+      <div className="relative bg-charcoal text-cream px-6 sm:px-8 pt-8 pb-7 overflow-hidden">
         {/* Subtle Organic Gold Arc Decoration */}
         <svg
           aria-hidden="true"
@@ -49,11 +49,11 @@ export function AuthContent({ onSuccess, isPage = false }) {
           fill="none"
           className="absolute -right-8 -top-6 w-44 h-auto opacity-30 pointer-events-none"
         >
-          <circle cx="160" cy="40" r="85" stroke="var(--color-ochre)" strokeWidth="1.5" />
-          <circle cx="160" cy="40" r="60" stroke="var(--color-ochre)" strokeWidth="1" />
+          <circle cx="160" cy="40" r="85" className="stroke-ochre" strokeWidth="1.5" />
+          <circle cx="160" cy="40" r="60" className="stroke-ochre" strokeWidth="1" />
         </svg>
 
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-ochre text-xs font-medium mb-3">
+        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-ochre-light text-xs font-medium mb-3">
           <Sparkles className="w-3.5 h-3.5" />
           <span>{authData.header.badge}</span>
         </div>
@@ -72,7 +72,7 @@ export function AuthContent({ onSuccess, isPage = false }) {
       <div className="p-6 sm:p-8 bg-cream">
         {step === "done" ? (
           <div className="py-8 text-center space-y-2.5">
-            <div className="w-12 h-12 rounded-full bg-forest/10 text-forest flex items-center justify-center mx-auto">
+            <div className="w-12 h-12 rounded-full bg-whatsapp/10 text-whatsapp flex items-center justify-center mx-auto">
               <CheckCircle2 className="w-7 h-7" />
             </div>
             <h3 className="font-serif text-2xl text-charcoal">
@@ -145,7 +145,7 @@ export function AuthContent({ onSuccess, isPage = false }) {
         )}
 
         {/* Legal Footer */}
-        <p className="text-[11px] text-olive text-center mt-6 leading-relaxed">
+        <p className="caption-legal text-center mt-6">
           {authData.form.termsText}{" "}
           <Link
             href={authData.form.termsLink.href}

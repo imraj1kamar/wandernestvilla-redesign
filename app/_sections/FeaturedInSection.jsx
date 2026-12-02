@@ -9,7 +9,7 @@ function PublicationLogo({ name, edition, variant }) {
           {name}
         </span>
         {edition && (
-          <span className="block text-[9px] tracking-[0.28em] text-ochre font-semibold mt-0.5">
+          <span className="block text-[9px] tracking-[0.28em] text-ochre-dark font-semibold mt-0.5">
             {edition}
           </span>
         )}
@@ -39,7 +39,7 @@ function PublicationLogo({ name, edition, variant }) {
           {name}
         </span>
         {edition && (
-          <span className="block text-[9px] tracking-[0.28em] text-ochre font-semibold mt-0.5">
+          <span className="block text-[9px] tracking-[0.28em] text-ochre-dark font-semibold mt-0.5">
             {edition}
           </span>
         )}
@@ -68,7 +68,7 @@ function PublicationLogo({ name, edition, variant }) {
         {name}
       </span>
       {edition && (
-        <span className="block text-[9px] tracking-[0.28em] text-ochre font-semibold mt-1">
+        <span className="block text-[9px] tracking-[0.28em] text-ochre-dark font-semibold mt-1">
           {edition}
         </span>
       )}

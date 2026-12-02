@@ -16,12 +16,12 @@ export default function PartnerBannerSection() {
         >
           <path
             d="M40 0C55 48 115 44 152 72C184 96 196 142 220 168V0H40Z"
-            fill="var(--color-moss)"
+            className="fill-olive/25"
           />
           <path
             d="M28 0C46 58 108 50 146 78C178 102 192 146 220 176"
-            stroke="var(--color-ochre)"
-            strokeWidth="2.5"
+            className="stroke-ochre"
+            strokeWidth="1.5"
             strokeLinecap="round"
           />
         </svg>
@@ -39,11 +39,11 @@ export default function PartnerBannerSection() {
 
         {/* Right: Editorial Copy & CTA */}
         <div className="lg:col-span-7 p-8 sm:p-12 lg:pl-14 lg:pr-20 relative z-10">
-          <span className="block text-sm sm:text-base font-medium text-ochre">
+          <span className="block eyebrow-label text-ochre-dark">
             {partnerData.eyebrow}
           </span>
 
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-[42px] font-normal text-charcoal mt-2 leading-[1.15]">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-charcoal mt-2 leading-[1.15]">
             {partnerData.title}
           </h2>
 
@@ -51,7 +51,12 @@ export default function PartnerBannerSection() {
             {partnerData.description}
           </p>
 
-          <Button href={partnerData.ctaHref} size="lg" className="mt-6">
+          <Button
+            href={partnerData.ctaHref}
+            variant="outline"
+            size="lg"
+            className="mt-6"
+          >
             {partnerData.ctaLabel}
           </Button>
         </div>

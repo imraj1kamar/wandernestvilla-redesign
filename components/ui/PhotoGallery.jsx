@@ -150,8 +150,8 @@ export default function PhotoGallery({
             variant="outline"
             size="sm"
             onClick={() => setLightboxIndex(0)}
-            leftIcon={<Images className="w-4 h-4 text-ochre" />}
-            className="absolute bottom-4 right-4 rounded-full bg-white/95 hover:bg-white font-semibold shadow-md"
+            leftIcon={<Images className="w-4 h-4" />}
+            className="absolute bottom-4 right-4 shadow-md"
           >
             Show all {normalizedImages.length} photos
           </Button>

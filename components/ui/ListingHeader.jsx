@@ -5,7 +5,6 @@ import Image from "next/image";
 import {
   Calendar,
   Users,
-  Zap,
   ChevronDown,
   SlidersHorizontal,
 } from "lucide-react";
@@ -16,6 +15,7 @@ import {
   toggleFilterItem,
   setSortBy,
 } from "@/store/slices/villaSlice";
+import BrandIcon from "@/components/ui/BrandIcon";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import Button from "@/components/ui/Button";
 import {
@@ -144,7 +144,7 @@ export default function ListingHeader({ totalCount, onOpenMobileFilters }) {
                 leftIcon={
                   <Calendar
                     className={`w-3.5 h-3.5 ${
-                      hasDates || dateOpen ? "text-white" : "text-olive"
+                      hasDates || dateOpen ? "text-white" : "text-charcoal"
                     }`}
                   />
                 }
@@ -152,7 +152,7 @@ export default function ListingHeader({ totalCount, onOpenMobileFilters }) {
                   <ChevronDown
                     className={`w-3.5 h-3.5 transition-transform duration-200 ${
                       dateOpen ? "rotate-180" : ""
-                    } ${hasDates || dateOpen ? "text-white/90" : "text-olive"}`}
+                    } ${hasDates || dateOpen ? "text-white/90" : "text-charcoal"}`}
                   />
                 }
               >
@@ -184,7 +184,7 @@ export default function ListingHeader({ totalCount, onOpenMobileFilters }) {
                 leftIcon={
                   <Users
                     className={`w-3.5 h-3.5 ${
-                      hasCustomGuests || guestOpen ? "text-white" : "text-olive"
+                      hasCustomGuests || guestOpen ? "text-white" : "text-charcoal"
                     }`}
                   />
                 }
@@ -195,7 +195,7 @@ export default function ListingHeader({ totalCount, onOpenMobileFilters }) {
                     } ${
                       hasCustomGuests || guestOpen
                         ? "text-white/90"
-                        : "text-olive"
+                        : "text-charcoal"
                     }`}
                   />
                 }
@@ -254,7 +254,14 @@ export default function ListingHeader({ totalCount, onOpenMobileFilters }) {
             <Button
               variant={instantBookOnly ? "pill-active" : "pill"}
               onClick={() => dispatch(toggleBooleanFilter("instantBookOnly"))}
-              rightIcon={<Zap className="w-3.5 h-3.5 text-ochre fill-ochre" />}
+              leftIcon={
+                <BrandIcon
+                  name="instant-reserve"
+                  className={`w-4 h-4 ${
+                    instantBookOnly ? "text-white" : "text-charcoal"
+                  }`}
+                />
+              }
             >
               <span>Instant Book</span>
             </Button>
@@ -270,9 +277,16 @@ export default function ListingHeader({ totalCount, onOpenMobileFilters }) {
                       toggleFilterItem({ key: "amenities", value: item.id })
                     )
                   }
+                  leftIcon={
+                    <BrandIcon
+                      name={item.icon}
+                      className={`w-4 h-4 ${
+                        active ? "text-white" : "text-charcoal"
+                      }`}
+                    />
+                  }
                 >
                   <span>{item.label}</span>
-                  <span>{item.emoji}</span>
                 </Button>
               );
             })}

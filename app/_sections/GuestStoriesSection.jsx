@@ -50,8 +50,8 @@ export default function GuestStoriesSection({ autoPlayMs = 4000 }) {
           variant="ghost"
           size="sm"
           onClick={() => setModalOpen(true)}
-          leftIcon={<PenLine className="w-4 h-4 text-ochre" />}
-          className="border-0 bg-transparent hover:bg-transparent text-forest hover:text-ochre font-medium px-2 py-1"
+          leftIcon={<PenLine className="w-4 h-4 text-charcoal" />}
+          className="border-0 bg-transparent hover:bg-transparent text-forest hover:text-ochre-dark font-medium px-2 py-1"
         >
           <span>Write a Review</span>
         </Button>

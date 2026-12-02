@@ -8,6 +8,8 @@ export function CarouselNavButtons({
   onNext,
   prevLabel = "Previous slide",
   nextLabel = "Next slide",
+  prevDisabled = false,
+  nextDisabled = false,
   variant = "outline",
   size = "sm",
   buttonClassName = "",
@@ -22,6 +24,7 @@ export function CarouselNavButtons({
         variant={variant}
         size={size}
         onClick={onPrev}
+        disabled={prevDisabled}
         aria-label={prevLabel}
         className={buttonClassName}
       >
@@ -34,6 +37,7 @@ export function CarouselNavButtons({
         variant={variant}
         size={size}
         onClick={onNext}
+        disabled={nextDisabled}
         aria-label={nextLabel}
         className={buttonClassName}
       >
@@ -48,9 +52,10 @@ export function CarouselDots({
   activeIndex = 0,
   onSelect,
   labelPrefix = "Show slide",
+  className = "",
 }) {
   return (
-    <div className="flex items-center gap-2">
+    <div className={`flex items-center gap-2 ${className}`.trim()}>
       {items.map((item, idx) => {
         const isActive = idx === activeIndex;
         return (

@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Star, BedDouble, Users, Car, Zap } from "lucide-react";
+import { Star, BedDouble, Users, Car } from "lucide-react";
+import BrandIcon from "@/components/ui/BrandIcon";
 import Button from "@/components/ui/Button";
 
 function VillaImageFrame({
@@ -14,7 +15,7 @@ function VillaImageFrame({
 }) {
   return (
     <div className={wrapperClass}>
-      <div className={`relative ${heightClass} rounded-2xl overflow-hidden`}>
+      <div className={`relative ${heightClass} rounded-2xl overflow-hidden bg-sand`}>
         <Link
           href={`/villas/${villa.slug}`}
           className="relative block w-full h-full"
@@ -37,7 +38,7 @@ function VillaImageFrame({
 
         {showInstantBadge && villa.instantBook && (
           <span className="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-forest/90 backdrop-blur-xs text-white text-[11px] font-medium">
-            <Zap className="w-3 h-3 fill-ochre text-ochre" />
+            <BrandIcon name="instant-reserve" className="w-3.5 h-3.5 text-ochre" />
             Instant Book
           </span>
         )}
@@ -71,7 +72,12 @@ function VillaPriceFooter({
         )}
       </div>
 
-      <Button href={`/villas/${slug}`} size="sm" className={buttonClass}>
+      <Button
+        href={`/villas/${slug}`}
+        variant="outline"
+        size="sm"
+        className={buttonClass}
+      >
         {ctaLabel}
       </Button>
     </div>
@@ -84,11 +90,61 @@ export default function VillaCard({
   layout = "grid",
 }) {
   const isDetailed = variant === "detailed";
+  const isHorizontal = variant === "horizontal";
   const isList = layout === "list";
+
+  if (isHorizontal) {
+    return (
+      <article className="bg-cream rounded-xl border border-sand overflow-hidden flex items-stretch w-full min-w-0 hover:border-charcoal/40 transition-colors">
+        <Link
+          href={`/villas/${villa.slug}`}
+          className="relative w-32 sm:w-44 min-h-[128px] shrink-0 bg-sand overflow-hidden block group"
+        >
+          <Image
+            src={villa.image}
+            alt={villa.title}
+            fill
+            sizes="(max-width: 640px) 128px, 176px"
+            className="object-cover transition-transform duration-500 group-hover:scale-105"
+          />
+        </Link>
+
+        <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between min-w-0">
+          <div className="min-w-0">
+            <Link href={`/villas/${villa.slug}`}>
+              <h3 className="font-serif font-bold text-lg sm:text-xl text-charcoal hover:text-forest transition-colors leading-snug truncate">
+                {villa.title}
+              </h3>
+            </Link>
+            <p className="font-sans font-normal text-xs sm:text-sm text-olive mt-1 truncate">
+              {villa.specsLine || `${villa.bhk} BHK • ${villa.location}`}
+            </p>
+          </div>
+
+          <div className="mt-3 pt-2.5 border-t border-sand flex flex-wrap items-center justify-between gap-2">
+            <div className="min-w-0">
+              <span className="text-sm sm:text-base font-bold text-charcoal">
+                ₹{villa.pricePerNight.toLocaleString("en-IN")}
+              </span>
+              <span className="text-xs text-olive"> / night</span>
+            </div>
+            <Button
+              href={`/villas/${villa.slug}`}
+              variant="outline"
+              size="xs"
+              className="shrink-0"
+            >
+              Explore Stay
+            </Button>
+          </div>
+        </div>
+      </article>
+    );
+  }
 
   if (isList) {
     return (
-      <article className="bg-white rounded-3xl border border-sand/90 shadow-xs hover:shadow-md transition-shadow duration-200 flex flex-col md:flex-row overflow-hidden">
+      <article className="bg-white rounded-xl border border-sand hover:border-charcoal/40 transition-colors duration-200 flex flex-col md:flex-row overflow-hidden">
         <VillaImageFrame
           villa={villa}
           showInstantBadge
@@ -102,7 +158,7 @@ export default function VillaCard({
             <div className="flex flex-wrap items-start justify-between gap-2">
               <div className="min-w-0">
                 <Link href={`/villas/${villa.slug}`}>
-                  <h3 className="font-serif text-xl sm:text-[22px] font-normal text-charcoal hover:text-forest transition-colors leading-snug">
+                  <h3 className="font-serif font-bold text-xl sm:text-[22px] text-charcoal hover:text-forest transition-colors leading-snug">
                     {villa.title}, {villa.location}
                   </h3>
                 </Link>
@@ -124,15 +180,15 @@ export default function VillaCard({
 
             <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-charcoal/90 mt-3">
               <span className="inline-flex items-center gap-1.5">
-                <BedDouble className="w-3.5 h-3.5 text-ochre" />
+                <BedDouble className="w-3.5 h-3.5 text-charcoal" />
                 {villa.bhk} BHK
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Users className="w-3.5 h-3.5 text-ochre" />
+                <Users className="w-3.5 h-3.5 text-charcoal" />
                 Up to {villa.maxGuests} Guests
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Car className="w-3.5 h-3.5 text-ochre" />
+                <Car className="w-3.5 h-3.5 text-charcoal" />
                 {villa.driveMumbaiHrs}h Mumbai • {villa.drivePuneHrs}h Pune
               </span>
             </div>
@@ -157,7 +213,7 @@ export default function VillaCard({
             showTaxNote
             ctaLabel="Explore Stay"
             priceClass="text-xl"
-            buttonClass="rounded-xl px-5 py-2.5 shrink-0"
+            buttonClass="px-5 py-2.5 shrink-0"
             containerClass="mt-4 pt-3.5 border-t border-sand/70 flex flex-wrap items-center justify-between gap-3"
           />
         </div>
@@ -166,7 +222,7 @@ export default function VillaCard({
   }
 
   return (
-    <article className="bg-white rounded-3xl border border-sand/90 shadow-xs hover:shadow-md transition-shadow duration-200 flex flex-col w-full h-full min-w-0">
+    <article className="bg-white rounded-xl border border-sand hover:border-charcoal/40 transition-colors duration-200 flex flex-col w-full h-full min-w-0 overflow-hidden">
       <VillaImageFrame
         villa={villa}
         showInstantBadge={isDetailed}
@@ -183,10 +239,10 @@ export default function VillaCard({
         <div className="min-w-0">
           <Link href={`/villas/${villa.slug}`}>
             <h3
-              className={`font-sans font-semibold ${
+              className={`font-serif font-bold ${
                 isDetailed
-                  ? "text-[15px] line-clamp-2"
-                  : "text-base sm:text-[17px]"
+                  ? "text-lg line-clamp-2"
+                  : "text-lg sm:text-xl"
               } text-charcoal hover:text-forest transition-colors leading-snug`}
             >
               {villa.title}, {villa.location}
@@ -206,7 +262,7 @@ export default function VillaCard({
             )}
           </div>
 
-          <p className="text-xs sm:text-[13px] text-charcoal/90 mt-2 line-clamp-1">
+          <p className="font-sans font-normal text-xs sm:text-sm text-olive mt-2 line-clamp-1">
             {villa.specsLine}
           </p>
 
@@ -235,7 +291,7 @@ export default function VillaCard({
           showTaxNote={isDetailed}
           ctaLabel={isDetailed ? "Explore Stay" : "Discover Stay"}
           priceClass={isDetailed ? "text-base sm:text-lg" : "text-lg sm:text-[19px]"}
-          buttonClass="rounded-xl px-4 py-2 shrink-0"
+          buttonClass="px-4 py-2 shrink-0"
           containerClass="mt-4 pt-3 border-t border-sand/60 flex flex-wrap items-end justify-between gap-2"
         />
       </div>

@@ -10,9 +10,9 @@
     "Top Rated"
   ],
   "quickAmenities": [
-    { "id": "Private Pool", "label": "Private Pool", "emoji": "🏊" },
-    { "id": "Pet Friendly", "label": "Pet Friendly", "emoji": "🐾" },
-    { "id": "Mist-Facing", "label": "Mist-Facing", "emoji": "⛰️" }
+    { "id": "Private Pool", "label": "Private Pool", "icon": "infinity-pool" },
+    { "id": "Pet Friendly", "label": "Pet Friendly", "icon": "pet-friendly" },
+    { "id": "Mist-Facing", "label": "Mist-Facing", "icon": "ocean-view" }
   ],
   "priceRange": {
     "min": 10000,

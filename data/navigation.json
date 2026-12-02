@@ -1,0 +1,22 @@
+{
+  "brand": {
+    "name": "wandernestvills",
+    "homeHref": "/"
+  },
+  "navLinks": [
+    { "id": "explore-villas", "label": "Explore Villas", "href": "/villas" },
+    { "id": "resorts", "label": "Resorts", "href": "/villas?type=Boutique+Resorts" },
+    { "id": "collections", "label": "Collections", "href": "/#collections" },
+    { "id": "weekend-guide", "label": "Weekend Guide", "href": "/#weekend-guide" }
+  ],
+  "headerActions": {
+    "primaryCta": {
+      "label": "Explore Stays",
+      "href": "/villas"
+    },
+    "account": {
+      "label": "Account",
+      "href": "/login"
+    }
+  }
+}

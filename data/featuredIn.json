@@ -1,0 +1,41 @@
+{
+  "eyebrow": "Press & Recognition",
+  "heading": "Featured In",
+  "publications": [
+    {
+      "id": "cnt-india",
+      "name": "Condé Nast Traveller",
+      "edition": "INDIA",
+      "variant": "serif-editorial",
+      "mention": "“Redefining slow monsoon luxury in the Sahyadris.”"
+    },
+    {
+      "id": "ad-india",
+      "name": "ARCHITECTURAL DIGEST",
+      "edition": "INDIA",
+      "variant": "sans-tracked",
+      "mention": "“Handpicked hillside homes with timeless warm aesthetics.”"
+    },
+    {
+      "id": "tl-india",
+      "name": "Travel + Leisure",
+      "edition": "SOUTH ASIA",
+      "variant": "serif-italic",
+      "mention": "“Effortless weekend escapes two hours from Mumbai.”"
+    },
+    {
+      "id": "elle-decor",
+      "name": "ELLE DECOR",
+      "edition": "INDIA",
+      "variant": "sans-bold",
+      "mention": "“Boutique villas blending privacy, views, and local craft.”"
+    },
+    {
+      "id": "gq-india",
+      "name": "GQ",
+      "edition": "INDIA",
+      "variant": "serif-monogram",
+      "mention": "“The gold standard for curated group getaways in Lonavala.”"
+    }
+  ]
+}

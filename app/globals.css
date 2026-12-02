@@ -1,26 +1,200 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Brand Color Palette */
+  --color-cream: #F9F7F2;
+  --color-sand: #EFECE4;
+  --color-forest: #1F3626;
+  --color-forest-dark: #15251a;
+  --color-ochre: #B6842D;
+  --color-ochre-light: #E5B96B;
+  --color-ochre-dark: #9c6f22;
+  --color-charcoal: #1E2420;
+  --color-olive: #5C645E;
+  --color-moss: #5C6B3C;
+  --color-mist: #E6E2D6;
+  --color-pine-glass: #18221B;
+  --color-whatsapp: #1F7A4C;
+
+  /* Typography (Google Fonts se connect hoga) */
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-cream);
+    color: var(--color-charcoal);
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-serif);
+    letter-spacing: -0.015em;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  /* 1. Layout & Section Spacing */
+  .container-page {
+    @apply max-w-[1440px] mx-auto px-3 sm:px-5 lg:px-6;
+  }
+
+  .section-padding {
+    @apply py-12 sm:py-16;
+  }
+
+  /* 2. Typography & Headings */
+  .section-title {
+    @apply font-serif text-3xl sm:text-4xl font-semibold text-charcoal;
+  }
+
+  .section-subtitle {
+    @apply text-sm sm:text-base text-olive mt-1.5;
+  }
+
+  /* 3. Reusable Buttons */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg 
+           bg-forest text-white text-sm font-medium transition-colors duration-200 
+           hover:bg-forest-dark active:scale-[0.99] cursor-pointer disabled:opacity-50;
+  }
+
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl 
+           bg-ochre text-white text-sm font-semibold transition-colors duration-200 
+           hover:bg-ochre-dark active:scale-[0.99] cursor-pointer;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg 
+           bg-white border border-sand text-charcoal text-sm font-medium 
+           transition-colors duration-200 hover:border-forest cursor-pointer;
+  }
+
+  /* 4. Filter & Category Pills (Hero + Listing Page) */
+  .pill-filter {
+    @apply inline-flex items-center gap-1.5 px-4 py-2 rounded-full 
+           bg-white border border-sand text-xs sm:text-sm font-medium text-charcoal 
+           transition-all duration-200 hover:border-forest cursor-pointer select-none shadow-2xs;
+  }
+
+  .pill-filter-active {
+    @apply inline-flex items-center gap-1.5 px-4 py-2 rounded-full 
+           bg-forest border border-forest text-xs sm:text-sm font-medium text-white 
+           transition-all duration-200 cursor-pointer select-none;
+  }
+
+  /* 5. Cards & Surfaces (Villa Cards, Review Cards, Search Bar) */
+  .card-surface {
+    @apply bg-white rounded-2xl border border-sand shadow-xs overflow-hidden 
+           transition-shadow duration-200 hover:shadow-md;
+  }
+
+  .card-sand {
+    @apply bg-sand rounded-3xl overflow-hidden;
+  }
+
+  /* 6. Image Overlay Badge (Top Rated, Monsoon Special) */
+  .badge-overlay {
+    @apply inline-flex items-center gap-1 px-3 py-1 rounded-full 
+           bg-forest/90 backdrop-blur-xs text-white text-xs font-medium;
+  }
+
+  /* 7. Form Controls (Listing Sidebar Filters) */
+  .checkbox-forest {
+    @apply w-4 h-4 rounded border-olive/40 accent-forest cursor-pointer;
+  }
+
+  .input-clean {
+    @apply w-full text-sm font-medium text-charcoal bg-transparent 
+           placeholder:text-olive/70 focus:outline-none;
+  }
+}
+
+/* Custom Price Range Slider */
+input[type="range"].range-forest {
+  accent-color: var(--color-forest);
+  cursor: pointer;
+}
+
+/* Slim Theme Scrollbars (Page & Sidebar Containers) */
+html::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scrollbar-theme::-webkit-scrollbar {
+  width: 2px;
+  height: 2px;
+}
+
+html::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+
+.scrollbar-theme::-webkit-scrollbar-track {
+  background: var(--color-sand);
+  border-radius: 9999px;
+}
+
+html::-webkit-scrollbar-thumb,
+.scrollbar-theme::-webkit-scrollbar-thumb {
+  background-color: color-mix(in srgb, var(--color-forest) 35%, transparent);
+  border-radius: 9999px;
+  transition: background-color 0.2s ease;
+}
+
+html::-webkit-scrollbar-thumb:hover,
+.scrollbar-theme::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-forest);
+}
+
+/* Firefox fallback without overriding ::-webkit-scrollbar width in Chromium */
+@supports (-moz-appearance: none) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, var(--color-forest) 35%, transparent) var(--color-cream);
+  }
+
+  .scrollbar-theme {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, var(--color-forest) 35%, transparent) var(--color-sand);
+  }
+}
+
+/* Hero Smooth Zoom-In & Text Reveal */
+@keyframes heroZoomIn {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes heroTextReveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.animate-hero-zoom {
+  animation: heroZoomIn 6.5s ease-out forwards;
+}
+
+.animate-hero-text {
+  animation: heroTextReveal 750ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }

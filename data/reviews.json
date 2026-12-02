@@ -1,0 +1,40 @@
+{
+  "heading": "Guest Stories / Reviews",
+  "items": [
+    {
+      "id": "rev-1",
+      "rating": 5,
+      "quote": "Booked The Mist-Facing Villa for a monsoon weekend with our family. The infinity pool overlooking the valley and the home-cooked Maharashtrian thali made it unforgettable.",
+      "route": "Mumbai / Pune",
+      "author": "Ananya & Rohan Deshmukh"
+    },
+    {
+      "id": "rev-2",
+      "rating": 5,
+      "quote": "Just a short drive from Pune and we felt completely away from city noise. Spotless rooms, warm caretakers, and zero check-in hassle.",
+      "route": "Mumbai / Pune",
+      "author": "Vikramaditya Kulkarni"
+    },
+    {
+      "id": "rev-3",
+      "rating": 5,
+      "quote": "Travelled with our golden retriever and parents across three generations. The enclosed lawn and evening mist views were unmatched.",
+      "route": "Mumbai / Pune",
+      "author": "Meera Nair & Family"
+    },
+    {
+      "id": "rev-4",
+      "rating": 5,
+      "quote": "Cascading Waters Villa exceeded every expectation—private waterfall views right from the deck and super responsive 24/7 guest support.",
+      "route": "Mumbai / Pune",
+      "author": "Siddharth & Neha Joshi"
+    },
+    {
+      "id": "rev-5",
+      "rating": 5,
+      "quote": "The Oak Crest Villa in Gold Valley has the best sunset deck in Lonavala. Already planning our next group getaway here.",
+      "route": "Mumbai / Pune",
+      "author": "Karan Malhotra"
+    }
+  ]
+}

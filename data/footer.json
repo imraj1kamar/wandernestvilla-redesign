@@ -1,0 +1,59 @@
+{
+  "columns": [
+    {
+      "id": "popular-areas",
+      "heading": "Popular Areas",
+      "links": [
+        { "label": "Lonavala Villas", "href": "/villas?location=Lonavala" },
+        { "label": "Khandala Estates", "href": "/villas?location=Khandala" },
+        { "label": "Gold Valley Stays", "href": "/villas?location=Gold+Valley" },
+        { "label": "Pawna Lake View", "href": "/villas?location=Lonavala" }
+      ]
+    },
+    {
+      "id": "for-guests",
+      "heading": "For Guests",
+      "links": [
+        { "label": "Explore Villas", "href": "/villas" },
+        { "label": "Boutique Resorts", "href": "/villas?type=Boutique+Resorts" },
+        { "label": "Top Collections", "href": "/#collections" },
+        { "label": "Weekend Guide", "href": "/#weekend-guide" }
+      ]
+    },
+    {
+      "id": "for-owners",
+      "heading": "For Owners",
+      "links": [
+        { "label": "List Your Property", "href": "/contact" },
+        { "label": "Owner Partnership", "href": "/#owner-banner" },
+        { "label": "Property Management", "href": "/contact" }
+      ]
+    },
+    {
+      "id": "company",
+      "heading": "Company",
+      "links": [
+        { "label": "About Us", "href": "/about" },
+        { "label": "Contact", "href": "/contact" },
+        { "label": "Travel Journal", "href": "/#weekend-guide" },
+        { "label": "Guest Reviews", "href": "/#guest-stories" }
+      ]
+    }
+  ],
+  "newsletter": {
+    "heading": "Join our Weekend Club",
+    "description": "Get early access to monsoon offers, curated stays, and Lonavala weekend guides.",
+    "placeholder": "Enter email address",
+    "successMessage": "Welcome to the Weekend Club!"
+  },
+  "socials": [
+    { "id": "facebook", "label": "Facebook", "href": "https://facebook.com" },
+    { "id": "instagram", "label": "Instagram", "href": "https://instagram.com" },
+    { "id": "twitter", "label": "Twitter", "href": "https://twitter.com" },
+    { "id": "youtube", "label": "YouTube", "href": "https://youtube.com" }
+  ],
+  "bottomBar": {
+    "brand": "wandernestvills",
+    "tagline": "Curated Stays • Privacy & Terms"
+  }
+}

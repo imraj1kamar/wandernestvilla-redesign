@@ -1,0 +1,29 @@
+{
+  "heading": "Why Book with Wandernest Vills",
+  "items": [
+    {
+      "id": "handpicked",
+      "icon": "badge-check",
+      "title": "Handpicked & Verified",
+      "description": "Villas personally visited for quality"
+    },
+    {
+      "id": "short-drive",
+      "icon": "car",
+      "title": "A Short Drive Away",
+      "description": "Quick weekend retreats from Mumbai & Pune"
+    },
+    {
+      "id": "vetted-luxury",
+      "icon": "gem",
+      "title": "Vetted Luxury",
+      "description": "Private pools, scenic views & home cooks"
+    },
+    {
+      "id": "guest-care",
+      "icon": "headphones",
+      "title": "24/7 Guest Care",
+      "description": "Smooth check-in & dedicated on-ground teams"
+    }
+  ]
+}

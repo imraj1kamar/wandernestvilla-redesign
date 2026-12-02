@@ -1,0 +1,42 @@
+{
+  "banner": {
+    "backgroundImage": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1800&q=85",
+    "defaultHeading": "Luxury Villas & Resorts in Lonavala"
+  },
+  "sortOptions": [
+    "Guest Favorites",
+    "Price: Low to High",
+    "Price: High to Low",
+    "Top Rated"
+  ],
+  "quickAmenities": [
+    { "id": "Private Pool", "label": "Private Pool", "emoji": "🏊" },
+    { "id": "Pet Friendly", "label": "Pet Friendly", "emoji": "🐾" },
+    { "id": "Mist-Facing", "label": "Mist-Facing", "emoji": "⛰️" }
+  ],
+  "priceRange": {
+    "min": 10000,
+    "max": 50000,
+    "step": 1000,
+    "minLabel": "₹10k",
+    "maxLabel": "₹50k+ /night"
+  },
+  "propertyTypes": [
+    "Private Villas",
+    "Boutique Resorts",
+    "Estates & Heritage Homes"
+  ],
+  "bedrooms": [
+    "2-3 BHK",
+    "4-5 BHK",
+    "6+ BHK"
+  ],
+  "popularAmenities": [
+    "Private Pool",
+    "Pet Friendly",
+    "Wi-Fi",
+    "Lawn/Garden",
+    "Chef/Cook On-Call",
+    "Jacuzzi"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "mist-facing-villa": [
+    {
+      "id": "mfv-rev-1",
+      "author": "Ananya & Rohan Deshmukh",
+      "location": "Mumbai",
+      "date": "August 2026",
+      "rating": 5,
+      "stayType": "Family Weekend",
+      "quote": "Waking up to thick monsoon mist rolling right over the infinity pool was magical. The in-house cook prepared an unforgettable Maharashtrian thali for our entire family."
+    },
+    {
+      "id": "mfv-rev-2",
+      "author": "Siddharth Kulkarni",
+      "location": "Pune",
+      "date": "July 2026",
+      "rating": 5,
+      "stayType": "Group Getaway",
+      "quote": "Just over an hour from Pune and completely cut off from city chaos. Spotless 5 BHK rooms, super attentive caretakers, and zero check-in hassle."
+    },
+    {
+      "id": "mfv-rev-3",
+      "author": "Neha & Kabir Mehta",
+      "location": "Mumbai",
+      "date": "June 2026",
+      "rating": 5,
+      "stayType": "Celebration Stay",
+      "quote": "The sunset deck and valley views are even better in person than in the photos. Already planning our next monsoon trip back here."
+    },
+    {
+      "id": "mfv-rev-4",
+      "author": "Aarav & Tanya Kapoor",
+      "location": "Pune",
+      "date": "May 2026",
+      "rating": 5,
+      "stayType": "Family Weekend",
+      "quote": "Glass-fronted living spaces gave everyone in our group a view of the Sahyadri ridges. Smooth Wi-Fi, clean pool water, and delicious poha every morning."
+    }
+  ],
+  "oak-crest-villa": [
+    {
+      "id": "ocv-rev-1",
+      "author": "Meera Nair & Family",
+      "location": "Mumbai",
+      "date": "August 2026",
+      "rating": 5,
+      "stayType": "Pet-Friendly Trip",
+      "quote": "Travelled with our golden retriever and parents across three generations. The enclosed lawn in Gold Valley was safe, lush, and super peaceful."
+    },
+    {
+      "id": "ocv-rev-2",
+      "author": "Karan Malhotra",
+      "location": "Pune",
+      "date": "July 2026",
+      "rating": 5,
+      "stayType": "Friends Reunion",
+      "quote": "Huge living hall, clean infinity pool, and great home-cooked barbecue in the evening. Easily one of the best maintained villas in Lonavala."
+    },
+    {
+      "id": "ocv-rev-3",
+      "author": "Shruti & Nikhil Patel",
+      "location": "Mumbai",
+      "date": "June 2026",
+      "rating": 5,
+      "stayType": "Group Getaway",
+      "quote": "Just two hours from South Mumbai and tucked into a quiet Gold Valley lane. All five bedrooms were spacious, airy, and spotless."
+    },
+    {
+      "id": "ocv-rev-4",
+      "author": "Raghavendra Iyer",
+      "location": "Pune",
+      "date": "May 2026",
+      "rating": 5,
+      "stayType": "Celebration Stay",
+      "quote": "Celebrated my parents' anniversary with 12 guests and two dogs. Caretakers handled every meal request seamlessly with zero fuss."
+    }
+  ],
+  "cascading-waters-villa": [
+    {
+      "id": "cwv-rev-1",
+      "author": "Vikramaditya Joshi",
+      "location": "Pune",
+      "date": "August 2026",
+      "rating": 5,
+      "stayType": "Monsoon Retreat",
+      "quote": "Watching the Khandala waterfall right from the outdoor deck with hot chai was surreal. The outdoor jacuzzi and private chef made it a 10/10 stay."
+    },
+    {
+      "id": "cwv-rev-2",
+      "author": "Priya & Aditya Rao",
+      "location": "Mumbai",
+      "date": "July 2026",
+      "rating": 5,
+      "stayType": "Family Getaway",
+      "quote": "Massive lawn for the kids, spotless bedrooms, and genuinely warm hospitality from the caretaker team throughout our 2-night stay."
+    },
+    {
+      "id": "cwv-rev-3",
+      "author": "Sanya & Devansh Shah",
+      "location": "Mumbai",
+      "date": "June 2026",
+      "rating": 5,
+      "stayType": "Group Getaway",
+      "quote": "The gorge views after afternoon rain felt straight out of a postcard. Having a private chef for dinner made relaxing by the pool effortless."
+    },
+    {
+      "id": "cwv-rev-4",
+      "author": "Pranav Gokhale",
+      "location": "Pune",
+      "date": "May 2026",
+      "rating": 5,
+      "stayType": "Celebration Stay",
+      "quote": "Quiet Khandala setting, well-kept jacuzzi, and spacious common lounge for board games at night. Worth every rupee for a large family trip."
+    }
+  ],
+  "mist-meadow-resort": [
+    {
+      "id": "mmr-rev-1",
+      "author": "Ritu Sharma",
+      "location": "Mumbai",
+      "date": "July 2026",
+      "rating": 5,
+      "stayType": "Couple Escape",
+      "quote": "Loved the boutique resort vibe—quiet, misty mornings, a clean pool courtyard, and fantastic multi-cuisine breakfast."
+    },
+    {
+      "id": "mmr-rev-2",
+      "author": "Arjun & Rhea Menon",
+      "location": "Pune",
+      "date": "August 2026",
+      "rating": 5,
+      "stayType": "Pet-Friendly Trip",
+      "quote": "Our beagle loved the ground-level suite opening onto green lawns. Quick 1-hour drive from Pune and super friendly staff."
+    },
+    {
+      "id": "mmr-rev-3",
+      "author": "Nandini & Sameer Verma",
+      "location": "Mumbai",
+      "date": "June 2026",
+      "rating": 5,
+      "stayType": "Family Weekend",
+      "quote": "Great option for smaller families wanting both privacy and resort dining. Room service was prompt and rooms felt fresh and cozy."
+    },
+    {
+      "id": "mmr-rev-4",
+      "author": "Kunal Bhosale",
+      "location": "Pune",
+      "date": "May 2026",
+      "rating": 5,
+      "stayType": "Couple Escape",
+      "quote": "Waking up to cool Lonavala mist around the pool deck was so peaceful. Instant booking confirmation made our last-minute plan stress-free."
+    }
+  ],
+  "vista-retreat-villa": [
+    {
+      "id": "vrv-rev-1",
+      "author": "Devika & Harshvardhan",
+      "location": "Pune",
+      "date": "August 2026",
+      "rating": 5,
+      "stayType": "Family & Pets",
+      "quote": "Great kids area, enclosed pet-friendly garden, and a super quick drive off the Expressway. Perfect for a relaxed weekend."
+    },
+    {
+      "id": "vrv-rev-2",
+      "author": "Malvika & Omkar Sane",
+      "location": "Mumbai",
+      "date": "July 2026",
+      "rating": 5,
+      "stayType": "Celebration Stay",
+      "quote": "Timber-ceiling living room feels warm and heritage-inspired. Evening barbecue beside the private pool was the highlight of our trip."
+    },
+    {
+      "id": "vrv-rev-3",
+      "author": "Tanvi Deshpande",
+      "location": "Pune",
+      "date": "June 2026",
+      "rating": 5,
+      "stayType": "Family Weekend",
+      "quote": "Three generations stayed comfortably across the 5 bedrooms. Toddlers had a safe play corner while our dog ran freely across the enclosed lawn."
+    },
+    {
+      "id": "vrv-rev-4",
+      "author": "Harshad & Pooja Kulkarni",
+      "location": "Mumbai",
+      "date": "May 2026",
+      "rating": 5,
+      "stayType": "Group Getaway",
+      "quote": "Easy access from Mumbai, spotless pool deck, and very polite caretakers. Ideal estate for a relaxed friends-and-family weekend."
+    }
+  ]
+}

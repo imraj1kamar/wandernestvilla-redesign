@@ -1,0 +1,138 @@
+{
+  "breadcrumbs": {
+    "homeLabel": "Home",
+    "homeHref": "/",
+    "listingLabel": "Villas in Maharashtra",
+    "listingHref": "/villas"
+  },
+  "locationRegion": "Maharashtra",
+  "headerActions": {
+    "mapShowLabel": "View on Map",
+    "mapHideLabel": "Hide Map",
+    "directionsLabel": "Get Directions"
+  },
+  "tabs": [
+    { "id": "overview", "label": "Overview" },
+    { "id": "spaces", "label": "Spaces & Rooms" },
+    { "id": "amenities", "label": "Amenities" },
+    { "id": "dining", "label": "Dining & Experiences" },
+    { "id": "location", "label": "Location & Map" },
+    { "id": "faqs", "label": "FAQs & Rules" }
+  ],
+  "specs": [
+    {
+      "id": "configuration",
+      "icon": "bed",
+      "label": "Configuration",
+      "field": "bhk",
+      "prefix": "",
+      "suffix": " Bedrooms"
+    },
+    {
+      "id": "capacity",
+      "icon": "users",
+      "label": "Capacity",
+      "field": "maxGuests",
+      "prefix": "Up to ",
+      "suffix": " Guests"
+    },
+    {
+      "id": "from-pune",
+      "icon": "car",
+      "label": "From Pune",
+      "field": "drivePuneHrs",
+      "prefix": "",
+      "suffix": " hrs drive"
+    },
+    {
+      "id": "from-mumbai",
+      "icon": "car",
+      "label": "From Mumbai",
+      "field": "driveMumbaiHrs",
+      "prefix": "",
+      "suffix": " hrs drive"
+    }
+  ],
+  "sections": {
+    "aboutHeading": "About This Stay",
+    "spacesHeading": "Spaces & Bedrooms",
+    "highlightsHeading": "Signature Highlights",
+    "amenitiesHeading": "Included Amenities",
+    "diningHeading": "Curated Meals & Experiences",
+    "locationHeading": "Neighborhood & Connectivity",
+    "faqsHeading": "Frequently Asked Questions",
+    "houseRulesHeading": "Good to Know & House Rules",
+    "checkInTimeLabel": "Check-in",
+    "checkOutTimeLabel": "Check-out"
+  },
+  "defaultSpaces": [
+    {
+      "id": "master-suite",
+      "title": "Master Valley Suite",
+      "subtitle": "First Floor • King Bed • Private Mist Balcony",
+      "description": "Floor-to-ceiling glass windows opening to panoramic Sahyadri hill views with an en-suite rain shower."
+    },
+    {
+      "id": "poolside-rooms",
+      "title": "Poolside Guest Bedrooms",
+      "subtitle": "Ground & Upper Level • King Beds • En-suite Baths",
+      "description": "Air-conditioned suites with direct sit-out access to the private swimming pool and manicured lawn."
+    },
+    {
+      "id": "living-deck",
+      "title": "Living Lounge & Sunset Deck",
+      "subtitle": "Double-Height Living • Indoor Dining • Outdoor Sit-Out",
+      "description": "Spacious lounge with indoor board games, smart TV, and an open-air verandah for monsoon chai."
+    }
+  ],
+  "defaultExperiences": [
+    "In-house trained cook preparing fresh Maharashtrian & North Indian meals",
+    "Evening bonfire & live barbecue setup on the lawn (on request)",
+    "Dedicated 24/7 caretaker for luggage, housekeeping & local assistance",
+    "Guided morning mist walks toward nearby Lonavala ridge viewpoints"
+  ],
+  "defaultFaqs": [
+    {
+      "id": "faq-meals",
+      "question": "Are meals included in the nightly tariff?",
+      "answer": "Breakfast is complimentary on select stays, while lunch, evening snacks, and dinner can be freshly prepared at the villa by our in-house cook at actual ingredient + minimal chef charges."
+    },
+    {
+      "id": "faq-pets",
+      "question": "Is the property pet-friendly?",
+      "answer": "Yes, furry companions are welcome at our pet-friendly villas with enclosed lawns. Prior intimation at booking helps our caretaker prepare pet bedding and bowls."
+    },
+    {
+      "id": "faq-pool",
+      "question": "What are the swimming pool timings?",
+      "answer": "The private pool is exclusive to your group and accessible from 7:00 AM to 10:00 PM daily for safety and water filtration."
+    },
+    {
+      "id": "faq-cancellation",
+      "question": "What is the cancellation & rescheduling policy?",
+      "answer": "Free cancellation or date rescheduling up to 7 days prior to check-in. Within 7 days, a one-time date credit is offered subject to availability."
+    }
+  ],
+  "booking": {
+    "defaultNights": 2,
+    "defaultGuests": 4,
+    "taxRate": 0.12,
+    "currencySymbol": "₹",
+    "perNightLabel": "/ night",
+    "taxNote": "Excl. taxes",
+    "checkInLabel": "Check-in",
+    "checkOutLabel": "Check-out",
+    "guestsLabel": "Total Guests",
+    "maxGuestsPrefix": "Max",
+    "nightSingular": "night",
+    "nightPlural": "nights",
+    "taxLabel": "GST & Hospitality Fee (12%)",
+    "totalLabel": "Total Estimate",
+    "instantBookCta": "Reserve Villa Now",
+    "requestBookCta": "Request to Book",
+    "trustNote": "100% Verified Property • Free cancellation up to 7 days",
+    "successTitle": "Booking Request Sent!",
+    "successMessageTemplate": "Our Lonavala concierge will confirm availability for {title} shortly.",
+    "modifyDatesLabel": "Modify Dates"
+  }
+}

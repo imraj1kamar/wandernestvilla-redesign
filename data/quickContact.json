@@ -1,0 +1,15 @@
+{
+  "phone": {
+    "tooltip": "Call Concierge",
+    "href": "tel:+919820012345"
+  },
+  "whatsapp": {
+    "tooltip": "Chat on WhatsApp",
+    "href": "https://wa.me/919820012345?text=Hi%20wandernestvills%2C%20I%20would%20like%20to%20enquire%20about%20a%20villa%20stay."
+  },
+  "enquiry": {
+    "tooltip": "Make an Enquiry",
+    "modalTitle": "Quick Villa Enquiry",
+    "modalSubtitle": "Share your dates & group size — our Lonavala concierge will call you back within 15 mins."
+  }
+}

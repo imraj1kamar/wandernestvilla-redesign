@@ -1,0 +1,33 @@
+{
+  "heading": "Lonavala Weekend Guide",
+  "items": [
+    {
+      "id": "guide-waterfalls",
+      "title": "Best waterfalls to visit",
+      "image": "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=800&q=85",
+      "rating": 5,
+      "href": "/villas?location=Lonavala"
+    },
+    {
+      "id": "guide-monsoon-drives",
+      "title": "Monsoon drives in Lonavala",
+      "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=85",
+      "rating": 5,
+      "href": "/villas?location=Lonavala"
+    },
+    {
+      "id": "guide-mist-trails",
+      "title": "Sunset points & mist trails",
+      "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=85",
+      "rating": 5,
+      "href": "/villas?location=Khandala"
+    },
+    {
+      "id": "guide-cafes-chikki",
+      "title": "Local cafes & chikki trails",
+      "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=85",
+      "rating": 5,
+      "href": "/villas?location=Lonavala"
+    }
+  ]
+}

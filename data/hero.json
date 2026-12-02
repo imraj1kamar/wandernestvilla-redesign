@@ -1,0 +1,33 @@
+{
+  "autoPlayMs": 5500,
+  "slides": [
+    {
+      "id": "hero-escape",
+      "title": "Find Your Perfect Escape with Wandernest Vills",
+      "subtitle": "Handpicked luxury villas & resorts, just a short drive from Mumbai and Pune.",
+      "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1800&q=85",
+      "imageAlt": "Luxury Lonavala infinity pool villa overlooking misty green hills"
+    },
+    {
+      "id": "hero-mist",
+      "title": "Misty Mornings Above the Sahyadri Valleys",
+      "subtitle": "Wake up to private infinity pools, warm home-cooked meals, and unhurried hill views.",
+      "image": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1800&q=85",
+      "imageAlt": "Private luxury estate lawn surrounded by lush Lonavala hills"
+    },
+    {
+      "id": "hero-gatherings",
+      "title": "Crafted for Gatherings, Celebrations & Slow Stays",
+      "subtitle": "Spacious 3 to 5 BHK retreats with enclosed gardens, outdoor dining, and dedicated caretakers.",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=85",
+      "imageAlt": "Sunlit pool deck and outdoor lounge at a private getaway villa"
+    },
+    {
+      "id": "hero-pet-friendly",
+      "title": "Pet-Friendly Estates Minutes Off the Expressway",
+      "subtitle": "Bring your whole family—including four-legged companions—for an effortless weekend getaway.",
+      "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1800&q=85",
+      "imageAlt": "Evening poolside villa illuminated under the twilight sky"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "mist-facing-villa": {
+    "addressLabel": "Tungarli Hills, Lonavala, Maharashtra 410403",
+    "embedUrl": "https://maps.google.com/maps?q=Tungarli%2C%20Lonavala%2C%20Maharashtra&t=&z=14&ie=UTF8&iwloc=&output=embed",
+    "externalMapUrl": "https://www.google.com/maps/search/?api=1&query=Tungarli+Lonavala+Maharashtra",
+    "landmarks": [
+      "Lonavala Railway Station — 10 mins",
+      "Tiger's Leap Viewpoint — 20 mins",
+      "NH-48 Mumbai-Pune Expressway — 8 mins"
+    ]
+  },
+  "oak-crest-villa": {
+    "addressLabel": "Gold Valley, Sector D, Lonavala, Maharashtra 410401",
+    "embedUrl": "https://maps.google.com/maps?q=Gold%20Valley%2C%20Lonavala%2C%20Maharashtra&t=&z=14&ie=UTF8&iwloc=&output=embed",
+    "externalMapUrl": "https://www.google.com/maps/search/?api=1&query=Gold+Valley+Lonavala+Maharashtra",
+    "landmarks": [
+      "Bhushi Dam — 15 mins",
+      "Lion's Point — 22 mins",
+      "Lonavala Main Market — 12 mins"
+    ]
+  },
+  "cascading-waters-villa": {
+    "addressLabel": "Kune Village, Khandala, Maharashtra 410301",
+    "embedUrl": "https://maps.google.com/maps?q=Kune%20Falls%2C%20Khandala%2C%20Maharashtra&t=&z=14&ie=UTF8&iwloc=&output=embed",
+    "externalMapUrl": "https://www.google.com/maps/search/?api=1&query=Kune+Falls+Khandala+Maharashtra",
+    "landmarks": [
+      "Kune Waterfalls — 5 mins",
+      "Duke's Nose Trailhead — 14 mins",
+      "Khandala Ghat Viewpoint — 10 mins"
+    ]
+  },
+  "mist-meadow-resort": {
+    "addressLabel": "Old Mumbai-Pune Highway, Lonavala, Maharashtra 410401",
+    "embedUrl": "https://maps.google.com/maps?q=Lonavala%2C%20Maharashtra&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    "externalMapUrl": "https://www.google.com/maps/search/?api=1&query=Lonavala+Maharashtra",
+    "landmarks": [
+      "Pawna Lake — 25 mins",
+      "Karla Caves — 18 mins",
+      "Lonavala Bus Stand — 9 mins"
+    ]
+  },
+  "vista-retreat-villa": {
+    "addressLabel": "Valvan Dam Road, Lonavala, Maharashtra 410401",
+    "embedUrl": "https://maps.google.com/maps?q=Valvan%20Dam%2C%20Lonavala%2C%20Maharashtra&t=&z=14&ie=UTF8&iwloc=&output=embed",
+    "externalMapUrl": "https://www.google.com/maps/search/?api=1&query=Valvan+Dam+Lonavala+Maharashtra",
+    "landmarks": [
+      "Valvan Dam Garden — 6 mins",
+      "Wax Museum — 8 mins",
+      "Expressway Exit — 5 mins"
+    ]
+  }
+}

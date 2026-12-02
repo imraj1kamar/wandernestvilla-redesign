@@ -1,0 +1,23 @@
+{
+  "heading": "Your Trusted Getaway Partner",
+  "items": [
+    {
+      "id": "curated-stays",
+      "icon": "concierge-cloche",
+      "title": "Curated Stays",
+      "description": "Only the best getaways, handpicked for you"
+    },
+    {
+      "id": "unmatched-service",
+      "icon": "verified-ribbon",
+      "title": "Unmatched Service",
+      "description": "Dedicated concierge & travel assistance"
+    },
+    {
+      "id": "impeccable-collection",
+      "icon": "villa-home",
+      "title": "Impeccable Collection",
+      "description": "Clean, safe, and quality-checked collection of stays"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "heading": "The Wandernest Standard",
+  "subtitle": "Enjoy our signature features that make every stay effortless and enjoyable.",
+  "autoPlayMs": 4500,
+  "slides": [
+    {
+      "id": "slide-1",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=85",
+      "alt": "Friends enjoying sunny lawn and private swimming pool at a Lonavala villa"
+    },
+    {
+      "id": "slide-2",
+      "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1800&q=85",
+      "alt": "Infinity pool overlooking misty green Sahyadri hills"
+    },
+    {
+      "id": "slide-3",
+      "image": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1800&q=85",
+      "alt": "Luxury hillside estate with lush outdoor garden"
+    },
+    {
+      "id": "slide-4",
+      "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1800&q=85",
+      "alt": "Evening poolside sit-out at a private getaway home"
+    }
+  ],
+  "features": [
+    { "id": "private-pool", "icon": "pool", "label": "Private Pool" },
+    { "id": "in-house-chef", "icon": "chef", "label": "In-house Chef" },
+    { "id": "butler-service", "icon": "butler", "label": "Butler Service" },
+    { "id": "caretaker-onsite", "icon": "caretaker", "label": "Caretaker Onsite" },
+    { "id": "local-experiences", "icon": "experiences", "label": "Local Experiences" },
+    { "id": "games-recreation", "icon": "games", "label": "Games & Recreation" },
+    { "id": "green-spaces", "icon": "garden", "label": "Green Open Spaces" },
+    { "id": "celebrations", "icon": "celebration", "label": "Personalised Celebrations" }
+  ]
+}

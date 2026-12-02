@@ -1,0 +1,39 @@
+{
+  "heading": "From Our Travel Journal",
+  "subtitle": "Curated weekend itineraries, monsoon drives, and slow-living guides across Lonavala & Khandala.",
+  "items": [
+    {
+      "id": "blog-monsoon-lonavala",
+      "slug": "48-hours-in-lonavala-monsoon-itinerary",
+      "category": "Weekend Itinerary",
+      "title": "48 Hours in Lonavala: A Slow Monsoon Escape from Mumbai & Pune",
+      "excerpt": "Skip the crowded viewpoints and discover misty ridge trails, hidden waterfalls near Kune, and private infinity pools overlooking the Sahyadris.",
+      "author": "Aarav Kulkarni",
+      "date": "November 18, 2026",
+      "readTime": "4 min read",
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=85"
+    },
+    {
+      "id": "blog-pet-friendly-getaways",
+      "slug": "best-pet-friendly-villas-near-mumbai-pune",
+      "category": "Pet Travel",
+      "title": "Travelling with Pets: What Makes a Luxury Villa Truly Paw-Friendly",
+      "excerpt": "From fully enclosed private lawns in Gold Valley to dedicated caretaker support, here is how to plan a stress-free weekend with your furry companion.",
+      "author": "Meera Deshmukh",
+      "date": "November 05, 2026",
+      "readTime": "5 min read",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85"
+    },
+    {
+      "id": "blog-maharashtrian-villa-dining",
+      "slug": "farm-to-table-maharashtrian-dining-at-private-villas",
+      "category": "Food & Culture",
+      "title": "Farm-to-Table Dining: Why In-House Villa Cooks Elevate Your Stay",
+      "excerpt": "Experience freshly prepared pithla-bhakri, evening lawn barbecues, and piping hot masala chai served right on your sunset deck.",
+      "author": "Rohan Joshi",
+      "date": "October 24, 2026",
+      "readTime": "3 min read",
+      "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1000&q=85"
+    }
+  ]
+}

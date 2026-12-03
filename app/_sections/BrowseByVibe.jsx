@@ -6,63 +6,9 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import SectionHeader from "@/components/ui/SectionHeader";
 import { CarouselDots, CarouselNavButtons } from "@/components/ui/CarouselControls";
+import vibesData from "@/data/vibes.json";
 
-const vibes = [
-  {
-    id: "heritage",
-    title: "Heritage Palaces",
-    count: "12 Regal Estates",
-    location: "Karjat & Udaipur",
-    image:
-      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80",
-    href: "/villas?vibe=heritage",
-  },
-  {
-    id: "beachfront",
-    title: "Beachfront Escapes",
-    count: "18 Oceanfront Mansions",
-    location: "Alibaug & Goa",
-    image:
-      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80",
-    href: "/villas?vibe=beachfront",
-  },
-  {
-    id: "mountain",
-    title: "High-Altitude Retreats",
-    count: "15 Mountain Sanctuaries",
-    location: "Lonavla & Kasauli",
-    image:
-      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80",
-    href: "/villas?vibe=mountain",
-  },
-  {
-    id: "events",
-    title: "Event Estates",
-    count: "20 Celebration Compounds",
-    location: "Pawna & Karjat",
-    image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
-    href: "/villas?vibe=events",
-  },
-  {
-    id: "islands",
-    title: "Private Island Villas",
-    count: "6 Exclusive Sanctuaries",
-    location: "Lakeside & Coastal",
-    image:
-      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
-    href: "/villas?vibe=islands",
-  },
-  {
-    id: "forest",
-    title: "Forest Sanctuaries",
-    count: "9 Wilderness Estates",
-    location: "Igatpuri & Coorg",
-    image:
-      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
-    href: "/villas?vibe=forest",
-  },
-];
+const vibes = vibesData.items;
 
 const CARD_STEP_PX = 300; // 280px card + 20px gap
 
@@ -109,9 +55,9 @@ export default function BrowseByVibe() {
   return (
     <section className="container-page section-padding overflow-hidden">
       <SectionHeader
-        eyebrow="Curated Collections"
-        title="Browse by Vibe"
-        subtitle="Filter by architectural character, scenic vistas, and the mood of your celebration."
+        eyebrow={vibesData.eyebrow}
+        title={vibesData.title}
+        subtitle={vibesData.subtitle}
         className="mb-10"
         rightAction={
           <div className="flex items-center gap-3">

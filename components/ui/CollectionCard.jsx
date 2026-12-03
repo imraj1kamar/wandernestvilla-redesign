@@ -16,7 +16,7 @@ export default function CollectionCard({
     <Link
       href={href}
       className={`group relative block rounded-2xl overflow-hidden bg-sand shadow-xs ${
-        isGuide ? "h-64 sm:h-72" : "h-72 sm:h-80"
+        isGuide ? "h-64 sm:h-72" : "h-42 sm:h-80"
       }`}
     >
       <Image

@@ -74,7 +74,7 @@ export default function HeroSection() {
                 fill
                 sizes="100vw"
                 preload={idx === 0}
-                loading={idx === 0 || isNext || isOutgoing ? "eager" : "lazy"}
+                loading="eager"
                 fetchPriority={idx === 0 ? "high" : "low"}
                 className={`object-cover object-center ${
                   isActive

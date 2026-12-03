@@ -21,7 +21,8 @@ export async function generateMetadata({ params }) {
 
   if (!blog) {
     return {
-      title: "Blog Not Found | WanderneStays};
+      title: "Blog Not Found | WanderneStays",
+    };
     }
 
     return {

@@ -1,0 +1,32 @@
+{
+  "eyebrow": "The Wandernest Philosophy",
+  "title": "Where Unrivaled Seclusion Meets Bespoke Hospitality",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80",
+    "alt": "Wandernest Luxury Architecture",
+    "badgeTitle": "The Wandernest Standard",
+    "badgeSubtitle": "100% Verified Private Estates • Uncompromised Seclusion"
+  },
+  "paragraphs": [
+    "At Wandernest Villas, we believe true luxury lies in undisturbed stillness. Our collection of private pool villas near Mumbai and Alibaug beachfront estates is curated for those who demand the complete privacy of a personal home paired with the uncompromising standards of a 5-star boutique resort.",
+    "Every estate is fully serviced by dedicated in-house chefs crafting farm-to-table coastal feasts and bespoke multi-course menus. Whether you seek an escape under monsoonal skies or sun-drenched mornings, experience premier 5-star hospitality in Lonavla, Karjat, and beyond."
+  ],
+  "stats": [
+    {
+      "value": "50+",
+      "label": "Private Estates"
+    },
+    {
+      "value": "100%",
+      "label": "Private Pools"
+    },
+    {
+      "value": "5★",
+      "label": "Dedicated Chefs"
+    }
+  ],
+  "cta": {
+    "label": "Read the complete Wandernest Story",
+    "href": "/about"
+  }
+}

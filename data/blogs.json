@@ -11,7 +11,35 @@
       "author": "Aarav Kulkarni",
       "date": "November 18, 2026",
       "readTime": "4 min read",
-      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=85"
+      "locationTag": "Lonavala & Khandala, Maharashtra",
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=85",
+      "sections": [
+        {
+          "id": "day-1-morning",
+          "eyebrow": "DAY 01 • MORNING TO AFTERNOON",
+          "heading": "08:30 AM — Scenic Ghat Drive & Early Villa Check-In",
+          "body": "Leave Mumbai or Pune early via the Mumbai–Pune Expressway before weekend traffic builds up at Khandala. Stop for cutting chai and hot batata vada near Khalapur before winding up toward Tungarli or Gold Valley for a quiet afternoon swim.",
+          "tip": "Pro Tip: Share your arrival time with your villa caretaker so freshly brewed ginger tea and warm poha are waiting on the verandah."
+        },
+        {
+          "id": "day-1-evening",
+          "eyebrow": "DAY 01 • DUSK & DINNER",
+          "heading": "05:00 PM — Sunset Deck & Home-Cooked Monsoon Feast",
+          "body": "As fog drifts right across the lawn, skip dining out in crowded market lanes. Have your in-house cook prepare crisp kanda bhaji and an authentic Maharashtrian pithla-bhakri dinner served indoors while rain taps against the glass doors.",
+          "tip": "Pro Tip: Request the lawn barbecue setup 24 hours in advance for covered sit-out seating during light drizzle."
+        },
+        {
+          "id": "day-2-morning",
+          "eyebrow": "DAY 02 • EXPLORE & UNWIND",
+          "heading": "07:30 AM — Quiet Waterfall Views at Kune & Rajmachi Point",
+          "body": "Wake up early for a peaceful drive toward Kune Village in Khandala while the 200-metre waterfall roars against lush cliffside foliage with barely a dozen visitors around, followed by a relaxed villa brunch before checkout.",
+          "tip": "Pro Tip: Carry lightweight waterproof footwear with good grip for slick monsoon stone trails."
+        }
+      ],
+      "recommendedVillaSlugs": [
+        "the-mist-facing-villa-lonavala",
+        "cascading-waters-villa-khandala"
+      ]
     },
     {
       "id": "blog-pet-friendly-getaways",
@@ -22,7 +50,28 @@
       "author": "Meera Deshmukh",
       "date": "November 05, 2026",
       "readTime": "5 min read",
-      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85"
+      "locationTag": "Gold Valley & Valvan, Lonavala",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85",
+      "sections": [
+        {
+          "id": "enclosed-lawns",
+          "eyebrow": "CHECKLIST 01 • SAFETY FIRST",
+          "heading": "Look for Fully Enclosed Lawns & Gated Verandahs",
+          "body": "Open hillside plots can make off-leash play stressful. Properties like The Oak Crest Villa in Gold Valley feature walled, manicured lawns where pets can run freely while you unwind by the pool deck.",
+          "tip": "Pro Tip: Share your pet's breed and count while booking so fresh bowls and cozy corner bedding are set up prior to check-in."
+        },
+        {
+          "id": "pet-meals",
+          "eyebrow": "CHECKLIST 02 • COMFORT & CARE",
+          "heading": "Freshly Prepared Pet Meals & Ground-Level Access",
+          "body": "Our in-house caretakers happily prepare plain boiled chicken, rice, or curd meals on request, while spacious ground-floor suites ensure senior dogs never have to climb steep staircases.",
+          "tip": "Pro Tip: Carry a familiar blanket or favourite toy so your furry companion settles into the new space within minutes."
+        }
+      ],
+      "recommendedVillaSlugs": [
+        "the-oak-crest-villa-lonavala",
+        "vista-retreat-villa-lonavala"
+      ]
     },
     {
       "id": "blog-maharashtrian-villa-dining",
@@ -33,7 +82,21 @@
       "author": "Rohan Joshi",
       "date": "October 24, 2026",
       "readTime": "3 min read",
-      "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1000&q=85"
+      "locationTag": "Lonavala, Maharashtra",
+      "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1000&q=85",
+      "sections": [
+        {
+          "id": "local-flavours",
+          "eyebrow": "CULINARY EXPERIENCE",
+          "heading": "Slow Meals Crafted Around Your Group's Pace",
+          "body": "One of the quietest luxuries of staying in a private villa is never having to watch the clock for restaurant closing hours. Our trained local cooks source fresh seasonal produce from Lonavala markets every morning to prepare homestyle Maharashtrian thalis, hot sabudana khichdi, and evening lawn barbecues.",
+          "tip": "Pro Tip: Ask your cook for seasonal wild greens and roasted corn on the cob during monsoon weekends."
+        }
+      ],
+      "recommendedVillaSlugs": [
+        "the-mist-facing-villa-lonavala",
+        "the-oak-crest-villa-lonavala"
+      ]
     }
   ]
 }

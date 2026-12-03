@@ -1,0 +1,41 @@
+{
+  "eyebrow": "Concierge & Inquiries",
+  "title": "Plan Your Private Escape",
+  "subtitle": "Whether you are planning a family retreat, milestone celebration, or corporate offsite, our villa specialists are here to curate every detail.",
+  "channels": [
+    {
+      "id": "phone",
+      "label": "Call Concierge",
+      "value": "+91 98200 12345",
+      "note": "Daily, 9:00 AM – 9:00 PM IST",
+      "href": "tel:+919820012345"
+    },
+    {
+      "id": "email",
+      "label": "Email Us",
+      "value": "concierge@wandernestvills.com",
+      "note": "We respond within 2 hours",
+      "href": "mailto:concierge@wandernestvills.com"
+    },
+    {
+      "id": "office",
+      "label": "Mumbai Studio",
+      "value": "Bandra West, Mumbai 400050",
+      "note": "By prior appointment",
+      "href": null
+    }
+  ],
+  "map": {
+    "title": "Wandernest Villas — Mumbai Studio",
+    "address": "Bandra West, Mumbai, Maharashtra 400050",
+    "embedUrl": "https://www.google.com/maps?q=Bandra+West,+Mumbai,+Maharashtra+400050&output=embed",
+    "directionsHref": "https://www.google.com/maps/search/?api=1&query=Bandra+West,+Mumbai,+Maharashtra+400050"
+  },
+  "form": {
+    "heading": "Send an Inquiry",
+    "description": "Share your preferred dates, group size, and destination—we will send tailored villa recommendations.",
+    "submitLabel": "Request Callback",
+    "successTitle": "Inquiry Received",
+    "successMessage": "Thank you for reaching out. A Wandernest villa specialist will contact you shortly."
+  }
+}

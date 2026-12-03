@@ -1,5 +1,6 @@
 "use client";
 
+import { Suspense } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronRight } from "lucide-react";
@@ -17,36 +18,47 @@ const formatSlug = (segment) =>
     .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
     .join(" ");
 
+function DynamicBreadcrumbs({ homeLabel, homeHref, className }) {
+  const pathname = usePathname();
+  const segments = pathname.split("/").filter(Boolean);
+  const crumbs = [{ label: homeLabel, href: homeHref }];
+
+  segments.forEach((seg, index) => {
+    const href = "/" + segments.slice(0, index + 1).join("/");
+    const isLast = index === segments.length - 1;
+    const label = SEGMENT_LABELS[seg] || formatSlug(seg);
+
+    crumbs.push({
+      label,
+      href: isLast ? undefined : href,
+    });
+  });
+
+  return <BreadcrumbNav crumbs={crumbs} className={className} />;
+}
+
 export default function Breadcrumbs({
   items,
   homeLabel = "Home",
   homeHref = "/",
   className = "container-page pt-6 pb-4",
 }) {
-  const pathname = usePathname();
+  if (items && items.length > 0) {
+    return <BreadcrumbNav crumbs={items} className={className} />;
+  }
 
-  // Agar custom items pass nahi hue toh pathname se dynamically build karein
-  const crumbs =
-    items && items.length > 0
-      ? items
-      : (() => {
-          const segments = pathname.split("/").filter(Boolean);
-          const list = [{ label: homeLabel, href: homeHref }];
+  return (
+    <Suspense fallback={<div className={className} />}>
+      <DynamicBreadcrumbs
+        homeLabel={homeLabel}
+        homeHref={homeHref}
+        className={className}
+      />
+    </Suspense>
+  );
+}
 
-          segments.forEach((seg, index) => {
-            const href = "/" + segments.slice(0, index + 1).join("/");
-            const isLast = index === segments.length - 1;
-            const label = SEGMENT_LABELS[seg] || formatSlug(seg);
-
-            list.push({
-              label,
-              href: isLast ? undefined : href,
-            });
-          });
-
-          return list;
-        })();
-
+function BreadcrumbNav({ crumbs, className }) {
   return (
     <div className={className}>
       <nav

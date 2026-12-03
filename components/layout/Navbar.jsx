@@ -1,10 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useSearchParams, useRouter } from "next/navigation";
 import { User, Menu, X } from "lucide-react";
-import BrandLogo from "@/components/ui/BrandLogo";
 import Button, { IconButton } from "@/components/ui/Button";
 import LoginModal from "@/components/ui/LoginModal";
 import navigationData from "@/data/navigation.json";
@@ -46,7 +46,14 @@ export default function Navbar() {
         {/* Mobile Header (< md) */}
         <div className="md:hidden h-16 px-4 bg-white flex items-center justify-between">
           <Link href={brand.homeHref} className="flex items-center shrink-0">
-            <BrandLogo variant="light" />
+            <Image
+              src={brand.logo}
+              alt={brand.name}
+              width={180}
+              height={40}
+              priority
+              className="h-8 w-auto object-contain"
+            />
           </Link>
 
           <button
@@ -68,7 +75,14 @@ export default function Navbar() {
         <div className="hidden md:flex container-page h-20 items-center justify-between gap-4">
           {/* Left: Brand Logo */}
           <Link href={brand.homeHref} className="flex items-center group shrink-0">
-            <BrandLogo variant="light" />
+            <Image
+              src={brand.logo}
+              alt={brand.name}
+              width={220}
+              height={48}
+              priority
+              className="h-9 lg:h-10 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
+            />
           </Link>
 
           {/* Center: Horizontal Navigation */}

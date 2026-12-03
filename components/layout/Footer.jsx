@@ -1,12 +1,13 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { Mail, Check } from "lucide-react";
-import BrandLogo from "@/components/ui/BrandLogo";
 import { IconButton } from "@/components/ui/Button";
 import { EmailInput } from "@/components/ui/FormFields";
 import footerData from "@/data/footer.json";
+import navigationData from "@/data/navigation.json";
 
 function SocialIcon({ id }) {
   const baseProps = {
@@ -69,8 +70,14 @@ export default function Footer() {
       <div className="container-page pt-14 pb-8">
         {/* Brand Row */}
         <div className="mb-10">
-          <Link href="/" className="inline-flex items-center">
-            <BrandLogo variant="dark" />
+          <Link href={navigationData.brand.homeHref} className="inline-flex items-center">
+            <Image
+              src={navigationData.brand.logo}
+              alt={navigationData.brand.name}
+              width={220}
+              height={48}
+              className="h-9 lg:h-10 w-auto object-contain mix-blend-screen"
+            />
           </Link>
         </div>
 

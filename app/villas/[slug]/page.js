@@ -15,7 +15,7 @@ export async function generateMetadata({ params }) {
 
   if (!villa) {
     return {
-      title: "Villa Not Found | wandernestvills",
+      title: "Villa Not Found | WanderneStays",
     };
   }
 

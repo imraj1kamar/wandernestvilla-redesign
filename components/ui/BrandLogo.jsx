@@ -25,9 +25,9 @@ export default function BrandLogo({ variant = "light", className = "" }) {
 
       {/* Two-Tone Brand Wordmark */}
       <span className="font-sans text-lg sm:text-xl font-bold tracking-[-0.02em] leading-none">
-        <span className="text-forest">wander</span>
+        <span className="text-forest">Wander</span>
         <span className={suffixColor}>
-          nest<span className="text-forest">v</span>ills
+          Nest<span className="text-forest">Vills</span>
         </span>
       </span>
     </span>

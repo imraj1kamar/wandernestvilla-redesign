@@ -20,8 +20,8 @@ const inter = Inter({
 
 export const metadata = {
   title: {
-    default: "wandernestvills | Luxury Weekend Villas & Resorts",
-    template: "%s | wandernestvills",
+    default: "WanderneStays | Luxury Weekend Villas & Resorts",
+    template: "%s | WanderneStays",
   },
   description:
     "Handpicked luxury villas & resorts, just a short drive from Mumbai and Pune.",

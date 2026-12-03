@@ -1,6 +1,7 @@
 {
   "brand": {
-    "name": "wandernestvills",
+    "name": "WanderneStays",
+    "logo": "/assest/images/common/logo.png",
     "homeHref": "/"
   },
   "navLinks": [
